@@ -1,64 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LOCAL EV HUB - EV Showrooms & Charging Points</title>
+  <meta name="description" content="Explore EV Showrooms & Charging Points near you on LOCAL EV HUB.">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #f4f7f6;
+      color: #1f2937;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background: #0f766e;
+      color: #ffffff;
+      text-align: center;
+      padding: 24px 16px;
+    }
+    header h1 {
+      font-size: 1.6rem;
+      margin-bottom: 6px;
+    }
+    header p {
+      font-size: 0.95rem;
+      opacity: 0.9;
+    }
+    main {
+      flex: 1;
+      width: 100%;
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+    .tabs {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .tab {
+      flex: 1;
+      padding: 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      background: #ffffff;
+      color: #334155;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .tab.active {
+      background: #0f766e;
+      color: #ffffff;
+      border-color: #0f766e;
+    }
+    #search {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 1rem;
+      margin-bottom: 16px;
+      background: #ffffff;
+    }
+    #list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .card {
+      background: #ffffff;
+      padding: 16px;
+      border-radius: 10px;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    }
+    .card h3 {
+      color: #0f766e;
+      margin-bottom: 6px;
+      font-size: 1.1rem;
+    }
+    .card p {
+      color: #4b5563;
+      font-size: 0.95rem;
+      line-height: 1.4;
+    }
+    footer {
+      text-align: center;
+      padding: 16px;
+      background: #e2e8f0;
+      color: #475569;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
 
-<p>Explore EV Showrooms & Charging Points</p>
+<header>
+  <h1>LOCAL EV HUB</h1>
+  <p>Find Electric Vehicles &amp; Charging Stations Near You</p>
+</header>
+
+<main>
+  <div class="tabs">
+    <button id="showrooms" class="tab active" onclick="changeTab('showroom')">EV Showrooms</button>
+    <button id="charging" class="tab" onclick="changeTab('charging')">Charging Points</button>
+  </div>
+
+  <input type="text" id="search" placeholder="Search EV models or charging points..." oninput="showItems()">
+
+  <div id="list"></div>
+</main>
+
+<footer>
+  <p>LOCAL EV HUB</p>
+  <p>Explore EV Showrooms &amp; Charging Points</p>
 </footer>
 
 <script>
-let current="showroom";
+let current = "showroom";
 
-let data={
-  showroom:[
+let data = {
+  showroom: [
     {
-      name:"TVS iQube",
-      details:"TVS Electric Scooter | Official Model"
+      name: "TVS iQube",
+      details: "TVS Electric Scooter | Official Model"
     },
     {
-      name:"TVS Orbiter",
-      details:"TVS Electric Scooter | Official Model"
+      name: "TVS Orbiter",
+      details: "TVS Electric Scooter | Official Model"
     }
   ],
-  charging:[]
+  charging: []
 };
 
-
-function changeTab(type){
- current=type;
- document.getElementById("showrooms")
- .classList.toggle("active",type==="showroom");
- document.getElementById("charging")
- .classList.toggle("active",type==="charging");
- showItems();
+function changeTab(type) {
+  current = type;
+  document.getElementById("showrooms")
+    .classList.toggle("active", type === "showroom");
+  document.getElementById("charging")
+    .classList.toggle("active", type === "charging");
+  showItems();
 }
 
-function showItems(){
- let search=document.getElementById("search")
- .value.toLowerCase();
+function showItems() {
+  let search = document.getElementById("search")
+    .value.toLowerCase();
 
- let list=document.getElementById("list");
- let items=data[current].filter(item=>
- item.name.toLowerCase().includes(search)
- );
+  let list = document.getElementById("list");
+  let items = data[current].filter(item =>
+    item.name.toLowerCase().includes(search)
+  );
 
- if(items.length===0){
- list.innerHTML=`
- <div class="card">
- <h3>${current==="showroom"?
- "EV Showrooms":"Charging Points"}</h3>
- <p>Listings coming soon!</p>
- <p>LOCAL EV HUB - More details will be added soon.</p>
- </div>`;
- return;
- }
+  if (items.length === 0) {
+    list.innerHTML = `
+      <div class="card">
+        <h3>${current === "showroom" ? "EV Showrooms" : "Charging Points"}</h3>
+        <p>Listings coming soon!</p>
+        <p>LOCAL EV HUB - More details will be added soon.</p>
+      </div>`;
+    return;
+  }
 
- list.innerHTML=items.map(item=>`
- <div class="card">
- <h3>${item.name}</h3>
- <p>${item.details}</p>
- </div>
- `).join("");
+  list.innerHTML = items.map(item => `
+    <div class="card">
+      <h3>${item.name}</h3>
+      <p>${item.details}</p>
+    </div>
+  `).join("");
 }
 
 showItems();
 </script>
-
 </body>
 </html>
