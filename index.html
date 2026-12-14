@@ -25,7 +25,7 @@ a.action{display:inline-block;margin-top:9px;color:var(--green);font-weight:800;
 select{width:100%;padding:11px;border:1px solid #cbded0;border-radius:9px;background:#fff;font-size:14px;color:var(--ink);min-width:0}.buttons{display:flex;gap:9px;flex-wrap:wrap;margin:10px 0}
 button.apply{background:var(--green);color:#fff;border:0;border-radius:10px;padding:12px 18px;font-weight:800;cursor:pointer}button.clear{background:#60756a}
 .note{background:#fff8e7;border:1px solid #f0dfb3;padding:12px;border-radius:12px;font-size:13px;color:#65521d;margin:12px 0}
-#vehicleGrid .card{border-radius:16px;padding:15px}#showroom-map iframe{display:block;width:100%;height:310px;border:0;border-radius:13px}
+#vehicleGrid .card{border-radius:16px;padding:15px}
 section{scroll-margin-top:90px}footer{text-align:center;padding:28px 16px;color:var(--muted);font-size:12px}
 @media(max-width:700px){main{padding:13px}.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.quicklinks{grid-template-columns:repeat(2,1fr)}nav.open{grid-template-columns:repeat(2,1fr)}.hero{padding:23px 20px}}
 @media(max-width:420px){.brand{font-size:18px}.brand small{font-size:8px;letter-spacing:1.3px}.filters{grid-template-columns:1fr 1fr}.card{padding:14px}.quicklinks a{font-size:13px}}
@@ -39,8 +39,8 @@ section{scroll-margin-top:90px}footer{text-align:center;padding:28px 16px;color:
 
 <nav>
   <a href="#showrooms" onclick="closeMenu()">EV Showrooms</a>
-  <a href="#showroom-map" onclick="closeMenu()">Showroom Map</a>
   <a href="#vehicles" onclick="closeMenu()">EV Vehicles</a>
+  <a href="#price-selection" onclick="closeMenu()">Price Selection</a>
   <a href="#charging" onclick="closeMenu()">Charging Points</a>
 </nav>
 
@@ -52,7 +52,6 @@ section{scroll-margin-top:90px}footer{text-align:center;padding:28px 16px;color:
 
   <div class="quicklinks">
     <a href="#showrooms">EV Showrooms</a>
-    <a href="#showroom-map">Showroom Map</a>
     <a href="#vehicles">EV Vehicles</a>
     <a href="#charging">Charging Points</a>
   </div>
@@ -81,29 +80,11 @@ section{scroll-margin-top:90px}footer{text-align:center;padding:28px 16px;color:
       </div>
     </div>
   </section>
-
-
-  <section id="showroom-map">
-    <h2>Showroom Location Map</h2>
-    <p class="sub">Select a pin to open that showroom in Google Maps. Locations are search pins; confirm the exact shop entrance before travelling.</p>
-    <div class="card" style="padding:10px;margin-bottom:12px">
-      <iframe title="Arvee TVS showroom map" width="100%" height="300" style="border:0;border-radius:12px"
-        loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-        src="https://maps.google.com/maps?q=Arvee%20TVS%20Nalgonda%20Telangana&t=&z=9&ie=UTF8&iwloc=&output=embed"></iframe>
-    </div>
-    <div class="grid">
-      <div class="card"><span class="tag">📍 Map Pin 1</span><h3>Arvee TVS – Nalgonda</h3><p class="muted">Nalgonda, Telangana</p><a class="mapbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Arvee+TVS+Nalgonda+Telangana">Open Pin in Google Maps ↗</a></div>
-      <div class="card"><span class="tag">📍 Map Pin 2</span><h3>Arvee TVS – Nakrekal</h3><p class="muted">Nakrekal, Telangana</p><a class="mapbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Arvee+TVS+Nakrekal+Telangana">Open Pin in Google Maps ↗</a></div>
-      <div class="card"><span class="tag">📍 Map Pin 3</span><h3>Arvee TVS – Chandur</h3><p class="muted">Chandur, Telangana</p><a class="mapbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Arvee+TVS+Chandur+Telangana">Open Pin in Google Maps ↗</a></div>
-      <div class="card"><span class="tag">📍 Map Pin 4</span><h3>Arvee TVS – Chityal</h3><p class="muted">Chityal, Telangana</p><a class="mapbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Arvee+TVS+Chityala+Telangana">Open Pin in Google Maps ↗</a></div>
-    </div>
-  </section>
-
-  <section id="vehicles">
+<section id="vehicles">
     <h2>EV Vehicles</h2>
     <p class="sub">Prices checked on TVS official website (Hyderabad page for iQube). Prices may change; verify with the dealer before booking.</p>
 
-    <div class="filters">
+    <div class="filters" id="price-selection">
       <div class="field">
         <label for="modelFilter">Select Vehicle / Model</label>
         <select id="modelFilter" onchange="updateResults()">
@@ -123,14 +104,6 @@ section{scroll-margin-top:90px}footer{text-align:center;padding:28px 16px;color:
         </select>
       </div>
       <div class="field">
-        <label for="subsidyFilter">Subsidy Selection</label>
-        <select id="subsidyFilter" onchange="updateResults()">
-          <option value="">All subsidy statuses</option>
-          <option value="available">PM E-DRIVE shown</option>
-          <option value="unavailable">No subsidy shown</option>
-        </select>
-      </div>
-      <div class="field">
         <label for="sortFilter">Sort Prices</label>
         <select id="sortFilter" onchange="sortVehicles()">
           <option value="">Default order</option>
@@ -145,78 +118,53 @@ section{scroll-margin-top:90px}footer{text-align:center;padding:28px 16px;color:
     </div>
 
     <div class="note">
-      TVS అధికారిక వెబ్‌సైట్‌లో కనిపించిన Ex-showroom ధరలు మాత్రమే ఇక్కడ చూపించబడ్డాయి. PM E-DRIVE మొత్తాన్ని TVS పేజీలో చూపిన చోట మాత్రమే చూపించాం. Orbiter V2 ధరను అధికారిక పేజీ స్పష్టంగా విడిగా చూపించలేదు కాబట్టి ధరను కల్పించి పెట్టలేదు. On-Road ధరలు చూపించబడవు. ధరలు మారవచ్చు.
+      TVS అధికారిక వెబ్‌సైట్‌లో కనిపించిన Ex-showroom ధరలు మాత్రమే ఇక్కడ చూపించబడ్డాయి. Orbiter V2 ధరను అధికారిక పేజీ స్పష్టంగా విడిగా చూపించలేదు కాబట్టి ధరను కల్పించి పెట్టలేదు. On-Road ధరలు చూపించబడవు. ధరలు మారవచ్చు.
     </div>
 
-    <div class="card" style="background:#effaf2;border-color:#a9d9b8;margin:14px 0">
-      <span class="tag">Government of India · PM E-DRIVE</span>
-      <h3>PM E-DRIVE Government Incentive</h3>
-      <p class="muted">PM E-DRIVE is a Government of India scheme. The official portal states that the scheme period has been extended to 31 March 2028 for applicable segments. Incentive availability and model eligibility are subject to official approval and scheme conditions.</p>
-      <p class="muted">Only the PM E-DRIVE amount explicitly displayed on the TVS model pricing page is shown. Do not assume that every variant receives the incentive. Final eligibility must be confirmed by the TVS dealer and scheme e-voucher process.</p>
-      <a class="action" href="https://pmedrive.heavyindustries.gov.in/" target="_blank" rel="noopener">Government PM E-DRIVE Official Portal ↗</a>
-    </div>
+
 
     <div class="grid" id="vehicleGrid">
-      <div class="card searchable vehicle" data-brand="iqube" data-price="120822" data-subsidy="available">
+      <div class="card searchable vehicle" data-brand="iqube" data-price="120822">
         <span class="tag">TVS iQube</span><h3>iQube 2.3 kWh</h3><div class="price">₹1,20,822</div>
-        <p class="tag" style="background:#e1f5e6;color:#075b35">TVS website PM E-DRIVE: ₹5,000</p>
-        <p class="muted">TVS Effective Ex-showroom (with PM E-DRIVE): ₹1,15,822.</p>
-        <p class="muted">Official Hyderabad Ex-showroom price (before PM E-Drive benefit).</p>
         <a class="action" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube-price-in-hyderabad" target="_blank" rel="noopener">TVS Official Price & Details ↗</a>
       </div>
-      <div class="card searchable vehicle" data-brand="iqube" data-price="146032" data-subsidy="available">
+      <div class="card searchable vehicle" data-brand="iqube" data-price="146032">
         <span class="tag">TVS iQube</span><h3>iQube 3.1 kWh</h3><div class="price">₹1,46,032</div>
-        <p class="tag" style="background:#e1f5e6;color:#075b35">TVS website PM E-DRIVE: ₹5,000</p>
-        <p class="muted">TVS Effective Ex-showroom (with PM E-DRIVE): ₹1,41,032.</p>
-        <p class="muted">Official Hyderabad Ex-showroom price (before PM E-Drive benefit).</p>
         <a class="action" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube-price-in-hyderabad" target="_blank" rel="noopener">TVS Official Price & Details ↗</a>
       </div>
-      <div class="card searchable vehicle" data-brand="iqube" data-price="153149" data-subsidy="available">
+      <div class="card searchable vehicle" data-brand="iqube" data-price="153149">
         <span class="tag">TVS iQube</span><h3>iQube 3.5 kWh</h3><div class="price">₹1,53,149</div>
-        <p class="tag" style="background:#e1f5e6;color:#075b35">TVS website PM E-DRIVE: ₹5,000</p>
-        <p class="muted">TVS Effective Ex-showroom (with PM E-DRIVE): ₹1,48,149.</p>
-        <p class="muted">Official Hyderabad Ex-showroom price (before PM E-Drive benefit).</p>
         <a class="action" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube-price-in-hyderabad" target="_blank" rel="noopener">TVS Official Price & Details ↗</a>
       </div>
-      <div class="card searchable vehicle" data-brand="iqube" data-price="156700" data-subsidy="available">
+      <div class="card searchable vehicle" data-brand="iqube" data-price="156700">
         <span class="tag">TVS iQube</span><h3>iQube MillionR Edition</h3><div class="price">₹1,56,700</div>
-        <p class="tag" style="background:#e1f5e6;color:#075b35">TVS website PM E-DRIVE: ₹5,000</p>
-        <p class="muted">TVS Effective Ex-showroom (with PM E-DRIVE): ₹1,51,700.</p>
-        <p class="muted">Official Hyderabad Ex-showroom price (before PM E-Drive benefit).</p>
         <a class="action" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube-price-in-hyderabad" target="_blank" rel="noopener">TVS Official Price & Details ↗</a>
       </div>
-      <div class="card searchable vehicle" data-brand="iqube" data-price="168016" data-subsidy="unavailable">
+      <div class="card searchable vehicle" data-brand="iqube" data-price="168016">
         <span class="tag">TVS iQube S</span><h3>iQube S 4.7 kWh</h3><div class="price">₹1,68,016</div>
-        <p class="muted">PM E-DRIVE subsidy: Not available for this variant.</p>
         
         <p class="muted">Official Hyderabad Ex-showroom price.</p>
         <a class="action" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube-price-in-hyderabad" target="_blank" rel="noopener">TVS Official Price & Details ↗</a>
       </div>
-      <div class="card searchable vehicle" data-brand="iqube" data-price="180377" data-subsidy="unavailable">
+      <div class="card searchable vehicle" data-brand="iqube" data-price="180377">
         <span class="tag">TVS iQube ST</span><h3>iQube ST 5.3 kWh</h3><div class="price">₹1,80,377</div>
-        <p class="muted">PM E-DRIVE subsidy: Not available for this variant.</p>
         
         <p class="muted">Official Hyderabad Ex-showroom price.</p>
         <a class="action" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube-price-in-hyderabad" target="_blank" rel="noopener">TVS Official Price & Details ↗</a>
       </div>
-      <div class="card searchable vehicle" data-brand="iqube" data-price="189544" data-subsidy="unavailable">
+      <div class="card searchable vehicle" data-brand="iqube" data-price="189544">
         <span class="tag">TVS iQube ST</span><h3>iQube ST Android Auto</h3><div class="price">₹1,89,544</div>
-        <p class="muted">PM E-DRIVE subsidy: Not available for this variant.</p>
         
         <p class="muted">Official Hyderabad Ex-showroom price.</p>
         <a class="action" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube-price-in-hyderabad" target="_blank" rel="noopener">TVS Official Price & Details ↗</a>
       </div>
-      <div class="card searchable vehicle" data-brand="orbiter" data-price="105150" data-subsidy="available">
+      <div class="card searchable vehicle" data-brand="orbiter" data-price="105150">
         <span class="tag">TVS Orbiter</span><h3>Orbiter V1 · 1.8 kWh</h3><div class="price">₹1,05,150</div>
-        <p class="tag" style="background:#e1f5e6;color:#075b35">TVS website PM E-DRIVE: ₹3,750</p>
-        <p class="muted">Effective Ex-showroom after displayed PM E-DRIVE: ₹1,01,400 (TVS website listing).</p>
-        <p class="muted">TVS official page price shown: ₹1,05,150 (including GST and charger); PM E-DRIVE shown: ₹3,750; IDC Range: 92 km.</p>
         <a class="action" href="https://www.tvsmotor.com/electric-scooters/tvs-orbiter" target="_blank" rel="noopener">TVS Official Website & Price ↗</a>
       </div>
-      <div class="card searchable vehicle" data-brand="orbiter" data-price="0" data-subsidy="unavailable">
+      <div class="card searchable vehicle" data-brand="orbiter" data-price="0">
         <span class="tag">TVS Orbiter</span><h3>Orbiter V2 · 3.1 kWh</h3><div class="price">Price: Contact TVS dealer</div>
         <p class="muted">IDC Range: 158 km (TVS official website). TVS page currently does not show a separate V2 Ex-showroom price in the published price breakdown.</p>
-        <p class="muted">PM E-DRIVE amount for V2: Not separately confirmed on the TVS price page.</p>
         <a class="action" href="https://www.tvsmotor.com/electric-scooters/tvs-orbiter" target="_blank" rel="noopener">TVS Official Website ↗</a>
       </div>
     </div>
@@ -246,7 +194,6 @@ function updateResults(){
   const query=document.getElementById('search').value.trim().toLowerCase();
   const brand=document.getElementById('modelFilter').value;
   const range=document.getElementById('priceFilter').value;
-  const subsidy=document.getElementById('subsidyFilter').value;
   let min=0,max=Infinity;
   if(range){[min,max]=range.split('-').map(Number);}
   let shown=0;
@@ -262,13 +209,12 @@ function updateResults(){
       const price=Number(card.dataset.price);
       if(!price || price<min || price>max) visible=false;
     }
-    if(isVehicle && subsidy && card.dataset.subsidy!==subsidy) visible=false;
 
     card.style.display=visible?'block':'none';
     if(isVehicle && visible) shown++;
   });
 
-  const vehicleSearchActive=brand!=='' || range!=='' || subsidy!=='';
+  const vehicleSearchActive=brand!=='' || range!=='';
   const vehicleQueryActive=query!=='' && document.querySelectorAll('.vehicle').length>0;
   document.getElementById('noResults').style.display=((vehicleSearchActive || vehicleQueryActive) && shown===0)?'block':'none';
 }
@@ -290,7 +236,6 @@ function clearFilters(){
   document.getElementById('search').value='';
   document.getElementById('modelFilter').value='';
   document.getElementById('priceFilter').value='';
-  document.getElementById('subsidyFilter').value='';
   document.getElementById('sortFilter').value='';
   document.querySelectorAll('.searchable').forEach(card=>card.style.display='block');
   document.getElementById('noResults').style.display='none';
