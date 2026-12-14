@@ -19,23 +19,69 @@
   --shadow:0 8px 24px rgba(5,77,49,.08)
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{margin:0;padding-top:76px;background:#f2f8f4;color:var(--ink);font:15px/1.55 Arial,sans-serif}
-header{position:fixed!important;top:0!important;left:0;right:0;width:100%;z-index:99999;background:#fff}
-.menu{border:0;background:var(--pale);color:var(--green);font-size:25px;border-radius:12px;padding:5px 13px;cursor:pointer;font-weight:800}
-.brand{font-size:21px;font-weight:900;color:var(--dark);letter-spacing:.3px}
-.brand small{display:block;font-size:10px;letter-spacing:2px;color:var(--muted);font-weight:800}
-nav{display:none;background:#fff;padding:12px 18px;border-bottom:1px solid var(--line)}
-nav.open{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
-nav a{padding:12px 8px;text-align:center;text-decoration:none;color:var(--dark);background:var(--pale);border:1px solid var(--line);border-radius:12px;font-weight:800}
+html{scroll-behavior:smooth;scroll-padding-top:250px}
+body{margin:0;background:#f2f8f4;color:var(--ink);font:15px/1.55 Arial,sans-serif}
+
+/* Fixed top area: header, menu, banner, quick links and search */
+.top-fixed{
+  position:sticky;
+  top:0;
+  z-index:99999;
+  background:#f2f8f4;
+  padding:5px 10px 7px;
+  box-shadow:0 3px 10px rgba(5,77,49,.10)
+}
+header{
+  position:relative;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  width:100%;
+  background:#fff;
+  padding:5px 8px;
+  border-radius:10px
+}
+.menu{
+  border:0;background:var(--pale);color:var(--green);
+  font-size:19px;border-radius:9px;padding:3px 9px;
+  cursor:pointer;font-weight:800
+}
+.brand{font-size:17px;font-weight:900;color:var(--dark);letter-spacing:.2px}
+.brand small{display:block;font-size:8px;letter-spacing:1px;color:var(--muted);font-weight:800}
+nav{display:none;background:#fff;padding:7px;border-bottom:1px solid var(--line)}
+nav.open{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+nav a{
+  padding:7px 4px;font-size:12px;text-align:center;text-decoration:none;
+  color:var(--dark);background:var(--pale);border:1px solid var(--line);
+  border-radius:9px;font-weight:800
+}
 main{max-width:1100px;margin:auto;padding:18px}
-.hero{background:linear-gradient(125deg,#064d31 0%,#087b45 55%,#11a566 100%);color:#fff;padding:30px;border-radius:22px;display:flex;align-items:center;justify-content:space-between;gap:18px;box-shadow:0 12px 28px rgba(5,77,49,.18)}
-.hero h1{margin:0 0 10px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;font-size:clamp(20px,3.2vw,34px);line-height:1.12;font-weight:900;letter-spacing:-.5px}.hero h1 span{display:block}
-.hero p{margin:0;opacity:.94;font-size:16px;font-weight:600}
-.hero-art{font-size:62px;white-space:nowrap;filter:drop-shadow(0 5px 6px rgba(0,0,0,.15))}
-.quicklinks{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:15px 0}
-.quicklinks a{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 7px;text-align:center;text-decoration:none;color:var(--dark);font-weight:900;box-shadow:var(--shadow)}
-.search{width:100%;padding:15px 16px;border:1px solid #b9d2c2;border-radius:14px;margin:10px 0 16px;font-size:16px;background:#fff;box-shadow:var(--shadow);outline-color:var(--green)}
+.hero{
+  background:linear-gradient(125deg,#064d31 0%,#087b45 55%,#11a566 100%);
+  color:#fff;padding:12px 15px;border-radius:13px;display:flex;
+  align-items:center;justify-content:space-between;gap:8px;
+  box-shadow:0 5px 12px rgba(5,77,49,.14);margin-top:7px
+}
+.hero h1{
+  margin:0 0 5px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:5px;font-size:clamp(15px,3vw,23px);line-height:1.12;
+  font-weight:900;letter-spacing:-.3px
+}
+.hero h1 span{display:block}
+.hero p{margin:0;opacity:.94;font-size:12px;font-weight:600}
+.hero-art{font-size:34px;white-space:nowrap;filter:drop-shadow(0 3px 4px rgba(0,0,0,.15))}
+.quicklinks{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:7px 0}
+.quicklinks a{
+  background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:7px 3px;text-align:center;text-decoration:none;color:var(--dark);
+  font-size:11px;line-height:1.2;font-weight:900;box-shadow:var(--shadow);
+  min-height:42px;display:flex;align-items:center;justify-content:center
+}
+.search{
+  width:100%;padding:9px 11px;border:1px solid #b9d2c2;border-radius:10px;
+  margin:3px 0 0;font-size:14px;background:#fff;box-shadow:var(--shadow);
+  outline-color:var(--green)
+}
 h2{font-size:24px;line-height:1.2;margin:26px 0 12px;color:var(--dark);font-weight:900;letter-spacing:-.3px}
 .sub{color:var(--muted);margin-top:-7px;font-weight:600}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:14px}
@@ -68,11 +114,11 @@ footer{text-align:center;padding:30px 18px;color:var(--muted);font-size:12px;fon
 @media(hover:hover){.card:hover{transform:translateY(-3px);box-shadow:0 13px 28px rgba(5,77,49,.12)}}
 @media(max-width:600px){
   nav.open{grid-template-columns:1fr}
-  .hero{padding:22px;border-radius:18px;flex-wrap:wrap}
-  .hero h1{width:100%;font-size:clamp(19px,5vw,27px);gap:8px}
-  .hero-art{font-size:42px;margin-left:auto}
-  .quicklinks{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
-  .quicklinks a{padding:13px 3px;font-size:clamp(11px,2.8vw,14px);line-height:1.25;min-height:76px;display:flex;align-items:center;justify-content:center}
+  .hero{padding:12px 13px;border-radius:13px;flex-wrap:wrap}
+  .hero h1{width:100%;font-size:clamp(15px,4vw,21px);gap:5px}
+  .hero-art{font-size:34px;margin-left:auto}
+  .quicklinks{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+  .quicklinks a{padding:7px 3px;font-size:11px;line-height:1.2;min-height:42px;display:flex;align-items:center;justify-content:center}
   .charging-card{align-items:flex-start;flex-direction:column}
   .charging-actions{width:100%}
   .buttons button{flex:1}
@@ -81,6 +127,8 @@ footer{text-align:center;padding:30px 18px;color:var(--muted);font-size:12px;fon
 </style>
 </head>
 <body>
+
+<div class="top-fixed">
 <header>
   <button class="menu" aria-label="Open menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
   <div class="brand">LOCAL EV HUB<small>NALGONDA • ELECTRIC MOBILITY DIRECTORY</small></div>
@@ -90,9 +138,11 @@ footer{text-align:center;padding:30px 18px;color:var(--muted);font-size:12px;fon
   <a href="#vehicles" onclick="closeMenu()">EV Vehicles</a>
   <a href="#charging" onclick="closeMenu()">Charging Points</a>
 </nav>
-<main>
 <section class="hero">
-  <div class="hero-copy"><h1><span>Find EV Showrooms</span><span>&amp; Charging Points</span></h1><p>Explore electric vehicles and services around Nalgonda.</p></div>
+  <div class="hero-copy">
+    <h1><span>Find EV Showrooms</span><span>&amp; Charging Points</span></h1>
+    <p>Explore electric vehicles and services around Nalgonda.</p>
+  </div>
   <div class="hero-art" aria-label="Electric scooters">🛵 ⚡ 🛵</div>
 </section>
 <div class="quicklinks">
@@ -101,28 +151,34 @@ footer{text-align:center;padding:30px 18px;color:var(--muted);font-size:12px;fon
   <a href="#charging">🔋 Charging Points</a>
 </div>
 <input class="search" id="search" placeholder="Search showroom, vehicle or charging point..." oninput="updateResults()" aria-label="Search">
+</div>
 
-  <div class="filters">
-    <div class="field"><label for="modelFilter">Select Vehicle / Model</label>
-      <select id="modelFilter" onchange="updateResults()">
-        <option value="">All EV Vehicles</option><option value="iqube">TVS iQube</option><option value="orbiter">TVS Orbiter</option>
-      </select>
-    </div>
-    <div class="field"><label for="priceFilter">Select Price Range</label>
-      <select id="priceFilter" onchange="updateResults()">
-        <option value="">All Prices</option><option value="0-100000">Below ₹1,00,000</option><option value="100000-150000">₹1,00,000 – ₹1,50,000</option><option value="150001-170000">₹1,50,001 – ₹1,70,000</option><option value="170001-200000">₹1,70,001 – ₹2,00,000</option>
-      </select>
-    </div>
-    <div class="field"><label for="benefitFilter">Subsidy / Benefit</label>
-      <select id="benefitFilter" onchange="updateResults()">
-        <option value="">All Options</option><option value="eligible">Show ₹5,000 indicative benefit</option><option value="regular">Regular reference price</option>
-      </select>
-    </div>
+<main>
+<div class="filters">
+  <div class="field">
+    <label for="modelFilter">Select Vehicle / Model</label>
+    <select id="modelFilter" onchange="updateResults()">
+      <option value="">All EV Vehicles</option><option value="iqube">TVS iQube</option><option value="orbiter">TVS Orbiter</option>
+    </select>
   </div>
-  <div class="buttons">
-    <button class="apply" onclick="updateResults()">Apply Selection</button>
-    <button class="apply clear" onclick="clearFilters()">↻ Clear</button>
+  <div class="field">
+    <label for="priceFilter">Select Price Range</label>
+    <select id="priceFilter" onchange="updateResults()">
+      <option value="">All Prices</option><option value="0-100000">Below ₹1,00,000</option><option value="100000-150000">₹1,00,000 – ₹1,50,000</option><option value="150001-170000">₹1,50,001 – ₹1,70,000</option><option value="170001-200000">₹1,70,001 – ₹2,00,000</option>
+    </select>
   </div>
+  <div class="field">
+    <label for="benefitFilter">Subsidy / Benefit</label>
+    <select id="benefitFilter" onchange="updateResults()">
+      <option value="">All Options</option><option value="eligible">Show ₹5,000 indicative benefit</option><option value="regular">Regular reference price</option>
+    </select>
+  </div>
+</div>
+
+<div class="buttons">
+  <button class="apply" onclick="updateResults()">Apply Selection</button>
+  <button class="apply clear" onclick="clearFilters()">↻ Clear</button>
+</div>
 
 <section id="showrooms">
   <h2>🏬 EV Showrooms</h2>
@@ -165,7 +221,6 @@ footer{text-align:center;padding:30px 18px;color:var(--muted);font-size:12px;fon
   <h2>🛵 EV Vehicles</h2>
   <p class="sub">Hyderabad reference prices currently saved in this project. Confirm final on-road price and scheme eligibility with the TVS dealer.</p>
   <div class="note">ధరలు Hyderabad reference figures మాత్రమే. అదనపు ₹5,000 తగ్గింపు అర్హత/ప్రస్తుత పథకం నిర్ధారణపై ఆధారపడి ఉంటుంది; అందరికీ వర్తిస్తుందని హామీ కాదు. Dealer quotation తప్పనిసరిగా చెక్ చేయండి.</div>
-
   <div class="grid" id="vehicleGrid">
     <div class="card searchable vehicle" data-brand="iqube" data-price="120822" data-benefit="eligible">
       <span class="tag">TVS iQube</span><h3>iQube 2.3 kWh</h3><div class="price">₹1,20,822</div>
@@ -254,39 +309,58 @@ footer{text-align:center;padding:30px 18px;color:var(--muted);font-size:12px;fon
   </div>
 </section>
 </main>
+
 <footer>LOCAL EV HUB • Prices and specifications are reference information and may change. Verify with the official TVS website/dealer before purchase.</footer>
+
 <script>
-function closeMenu(){document.querySelector('nav').classList.remove('open')}
+function closeMenu(){
+  document.querySelector('nav').classList.remove('open')
+}
+
 function updateResults(){
   const query=document.getElementById('search').value.trim().toLowerCase();
   const brand=document.getElementById('modelFilter').value;
   const range=document.getElementById('priceFilter').value;
   const benefit=document.getElementById('benefitFilter').value;
   let min=0,max=Infinity;
+
   if(range)[min,max]=range.split('-').map(Number);
+
   let vehicleShown=0;
+
   document.querySelectorAll('.searchable').forEach(card=>{
     const text=card.textContent.toLowerCase();
     const isVehicle=card.classList.contains('vehicle');
     let visible=text.includes(query);
+
     if(isVehicle&&brand&&card.dataset.brand!==brand)visible=false;
+
     if(isVehicle&&range){
       const price=Number(card.dataset.price);
       if(!price||price<min||price>max)visible=false;
     }
+
     if(isVehicle&&benefit&&card.dataset.benefit!==benefit)visible=false;
+
     card.style.display=visible?(card.classList.contains('charging-card')?'flex':'block'):'none';
+
     if(isVehicle&&visible)vehicleShown++;
   });
+
   const filtersActive=brand!==''||range!==''||benefit!==''||query!=='';
   document.getElementById('noResults').style.display=filtersActive&&vehicleShown===0?'block':'none';
 }
+
 function clearFilters(){
   document.getElementById('search').value='';
   document.getElementById('modelFilter').value='';
   document.getElementById('priceFilter').value='';
   document.getElementById('benefitFilter').value='';
-  document.querySelectorAll('.searchable').forEach(card=>card.style.display=card.classList.contains('charging-card')?'flex':'block');
+
+  document.querySelectorAll('.searchable').forEach(card=>{
+    card.style.display=card.classList.contains('charging-card')?'flex':'block';
+  });
+
   document.getElementById('noResults').style.display='none';
 }
 </script>
