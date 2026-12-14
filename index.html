@@ -5,133 +5,139 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>LOCAL EV HUB - Nalgonda</title>
-<meta name="description" content="Find EV showrooms, vehicles and charging points in Nalgonda.">
+<meta name="description" content="Find EV Showrooms, Electric Vehicles and Charging Stations in Nalgonda.">
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:Arial,sans-serif;background:#f1f8f3;color:#183e2c}
-header{background:#087d45;color:white;padding:20px 15px}
-.topbar{display:flex;align-items:center;gap:14px}
-.menu-btn{background:none;border:0;color:white;font-size:35px;cursor:pointer}
-.logo{font-size:27px;font-weight:bold}
-header p{margin:8px 0 0;font-size:17px}
-.overlay{display:none;position:fixed;inset:0;background:#0008;z-index:100}
+body{margin:0;font-family:Arial,sans-serif;background:#f5f8f6;color:#222}
+header{background:#087d45;color:white;padding:15px}
+.topbar{display:flex;align-items:center;gap:15px}
+.menu-btn{background:none;border:0;color:white;font-size:29px;cursor:pointer}
+.logo{font-size:25px;font-weight:bold}
+header p{margin:8px 0 0;font-size:16px}
+.overlay{display:none;position:fixed;inset:0;background:#0008;z-index:9}
 .overlay.show{display:block}
-.drawer{position:fixed;top:0;left:-290px;width:280px;height:100%;background:white;z-index:101;padding:20px;transition:left .3s}
+.drawer{position:fixed;top:0;left:-290px;width:270px;height:100%;background:white;z-index:10;padding:18px;transition:.3s;box-shadow:2px 0 10px #777}
 .drawer.show{left:0}
-.drawer-head{display:flex;justify-content:space-between;align-items:center;color:#087d45;font-size:21px;font-weight:bold;margin-bottom:25px}
-.close-btn{background:none;border:0;font-size:30px}
-.drawer a{display:block;text-decoration:none;color:#087d45;font-size:19px;font-weight:bold;padding:18px 8px;border-bottom:1px solid #ddd}
-.hero{background:#087d45;color:white;margin:20px;padding:35px 22px;border-radius:18px}
-.hero h1{font-size:30px}
-.hero p{font-size:19px;line-height:1.5}
-.search{padding:0 20px}
-.search input{width:100%;padding:17px;border:1px solid #ccc;border-radius:12px;font-size:17px}
-.tabs{display:flex;gap:9px;padding:20px}
-.tabs a{flex:1;text-align:center;background:#dcece2;color:#087d45;padding:15px 4px;border-radius:12px;font-weight:bold;text-decoration:none;font-size:14px}
-section{padding:12px 20px;scroll-margin-top:10px}
-h2{font-size:27px;color:#087d45}
-.card{background:white;border:1px solid #ddd;border-radius:16px;padding:20px;margin-bottom:15px;box-shadow:0 2px 5px #00000008}
-.card h3{font-size:22px;margin-top:0}
-.card p{font-size:17px;line-height:1.5}
-.price{color:#087d45;font-size:24px;font-weight:bold}
-.btn{display:inline-block;background:#087d45;color:white;padding:13px 16px;margin:5px 3px;border:0;border-radius:9px;font-size:16px;text-decoration:none;cursor:pointer}
-.price-box{background:#e3f1e7;padding:16px;border-radius:14px;margin-bottom:18px}
-.price-box label{display:block;font-size:18px;font-weight:bold;margin-bottom:10px;color:#087d45}
-.price-box select{width:100%;padding:14px;border:1px solid #aaa;border-radius:10px;font-size:16px;background:white}
-.filter-buttons{display:flex;flex-wrap:wrap;gap:5px;margin-top:12px}
+.drawer-head{display:flex;justify-content:space-between;align-items:center;color:#087d45;font-size:19px;font-weight:bold;margin-bottom:25px}
+.close-btn{background:none;border:0;font-size:28px}
+.drawer a{display:block;text-decoration:none;color:#087d45;padding:17px 10px;border-bottom:1px solid #ddd;font-size:18px;font-weight:bold}
+.hero{background:#087d45;color:white;padding:35px 20px;text-align:center}
+.hero h1{font-size:28px}
+.hero p{font-size:17px;line-height:1.5}
+.search{padding:15px}
+.search input{width:100%;padding:15px;border:1px solid #ccc;border-radius:9px;font-size:17px}
+.tabs{display:flex;gap:8px;padding:10px;flex-wrap:wrap}
+.tabs a{flex:1;min-width:95px;text-align:center;background:#087d45;color:white;text-decoration:none;padding:14px 5px;border-radius:8px;font-size:14px;font-weight:bold}
+section{padding:15px;scroll-margin-top:10px}
+h2{font-size:23px;color:#087d45}
+.card{background:white;border:1px solid #ddd;border-radius:10px;padding:17px;margin:12px 0;box-shadow:0 2px 5px #0000000d}
+.card h3{font-size:20px;margin:0 0 10px}
+.card p{font-size:16px;line-height:1.5;margin:7px 0}
+.price{color:#087d45;font-size:22px;font-weight:bold}
+.btn{display:inline-block;background:#087d45;color:white;text-decoration:none;padding:11px 16px;border-radius:7px;margin-top:10px}
+.price-box{background:#e3f1e7;padding:16px;border-radius:10px;margin:12px 0}
+.price-box label{display:block;font-size:17px;font-weight:bold;margin-bottom:10px}
+.price-box select{width:100%;padding:14px;border:1px solid #aaa;border-radius:7px;font-size:16px;background:white}
+.filter-buttons{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.filter-buttons button{background:#087d45;color:white;border:0;padding:11px 14px;border-radius:7px;font-size:14px}
 .small{font-size:13px;color:#66776d}
-.hidden{display:none}
-footer{background:#087d45;color:white;text-align:center;padding:25px}
-@media(max-width:400px){.logo{font-size:23px}.hero h1{font-size:26px}h2{font-size:24px}}
+.hidden{display:none!important}
+footer{background:#087d45;color:white;text-align:center;padding:25px 15px;margin-top:20px}
+footer h2{color:white}
+@media(max-width:400px){.logo{font-size:21px}.hero h1{font-size:24px}}
 </style>
 </head>
 <body>
 
 <div class="overlay" id="overlay" onclick="closeMenu()"></div>
+
 <div class="drawer" id="drawer">
- <div class="drawer-head">
-  <span>⚡ LOCAL EV HUB</span>
-  <button class="close-btn" onclick="closeMenu()">×</button>
- </div>
- <a href="#showrooms" onclick="closeMenu()">🏢 EV Showrooms</a>
- <a href="#vehicles" onclick="closeMenu()">🛵 EV Vehicles</a>
- <a href="#charging" onclick="closeMenu()">🔌 Charging Points</a>
+  <div class="drawer-head">
+    <span>⚡ LOCAL EV HUB</span>
+    <button class="close-btn" onclick="closeMenu()">×</button>
+  </div>
+  <a href="#showrooms" onclick="closeMenu()">🏢 EV Showrooms</a>
+  <a href="#vehicles" onclick="closeMenu()">🛵 EV Vehicles</a>
+  <a href="#charging" onclick="closeMenu()">🔌 Charging Points</a>
 </div>
 
 <header>
- <div class="topbar">
-  <button class="menu-btn" onclick="openMenu()">☰</button>
-  <div class="logo">LOCAL EV HUB</div>
- </div>
- <p>NALGONDA</p>
- <p>Find EV Showrooms & Charging Stations Near You</p>
+  <div class="topbar">
+    <button class="menu-btn" onclick="openMenu()">☰</button>
+    <div class="logo">⚡ LOCAL EV HUB</div>
+  </div>
+  <p>NALGONDA</p>
+  <p>Find EV Showrooms & Charging Stations Near You</p>
 </header>
 
 <div class="hero">
- <h1>Welcome to LOCAL EV HUB</h1>
- <p>Find EV Showrooms, Vehicles and Charging Points in Nalgonda.</p>
+  <h1>Welcome to LOCAL EV HUB</h1>
+  <p>Find EV Showrooms, Electric Vehicles and Charging Points in Nalgonda.</p>
 </div>
 
 <div class="search">
- <input type="search" id="search" placeholder="Search TVS, iQube, Orbiter, Charging...">
+  <input type="search" id="search" placeholder="🔍 Search Showroom, Vehicle or Location...">
 </div>
 
 <div class="tabs">
- <a href="#showrooms">🏢 EV Showrooms</a>
- <a href="#vehicles">🛵 EV Vehicles</a>
- <a href="#charging">🔌 Charging Points</a>
+  <a href="#showrooms">🏢 EV Showrooms</a>
+  <a href="#vehicles">🛵 EV Vehicles</a>
+  <a href="#charging">🔌 Charging Points</a>
 </div>
 
 <section id="showrooms">
 <h2>🏢 EV Showrooms</h2>
 
 <div class="card searchable">
-<h3>Arvee TVS – Nalgonda</h3>
+<h3>Arvee TVS - Nalgonda</h3>
 <p>TVS Showroom</p>
 <p>📍 DVK Road, Nalgonda</p>
-<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Arvee+TVS+Nalgonda" target="_blank">Get Location</a>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Arvee+TVS+DVK+Road+Nalgonda" target="_blank">📍 Get Directions</a>
 </div>
 
 <div class="card searchable">
-<h3>Arvee TVS – Nakrekal</h3>
+<h3>Arvee TVS - Nakrekal</h3>
 <p>TVS Showroom</p>
 <p>📍 Nakrekal</p>
-<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Arvee+TVS+Nakrekal" target="_blank">Get Location</a>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Arvee+TVS+Nakrekal" target="_blank">📍 Get Directions</a>
 </div>
 
 <div class="card searchable">
-<h3>Arvee TVS – Chandur</h3>
+<h3>Arvee TVS - Chandur</h3>
 <p>TVS Showroom</p>
 <p>📍 Chandur</p>
-<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Arvee+TVS+Chandur" target="_blank">Get Location</a>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Arvee+TVS+Chandur+Nalgonda" target="_blank">📍 Get Directions</a>
 </div>
 
 <div class="card searchable">
-<h3>Arvee TVS – Chityal</h3>
+<h3>Arvee TVS - Chityal</h3>
 <p>TVS Showroom</p>
 <p>📍 Chityal</p>
-<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Arvee+TVS+Chityal" target="_blank">Get Location</a>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Arvee+TVS+Chityal" target="_blank">📍 Get Directions</a>
 </div>
 </section>
 
 <section id="vehicles">
-<h2>🛵 EV Vehicles – TVS</h2>
+<h2>🛵 EV Vehicles - TVS</h2>
 
+<!-- PRICE SELECTION -->
 <div class="price-box">
-<label for="priceFilter">💰 Select Vehicle Price Range</label>
+<label for="priceFilter">💰 Select Vehicle Price</label>
+
 <select id="priceFilter">
- <option value="all">Show All Prices</option>
- <option value="100000-125000">₹1,00,000 – ₹1,25,000</option>
- <option value="125000-150000">₹1,25,001 – ₹1,50,000</option>
- <option value="150000-175000">₹1,50,001 – ₹1,75,000</option>
- <option value="175000-200000">₹1,75,001 – ₹2,00,000</option>
+<option value="all">Show All Prices</option>
+<option value="100000-125000">₹1,00,000 - ₹1,25,000</option>
+<option value="125000-150000">₹1,25,001 - ₹1,50,000</option>
+<option value="150000-175000">₹1,50,001 - ₹1,75,000</option>
+<option value="175000-200000">₹1,75,001 - ₹2,00,000</option>
 </select>
 
 <div class="filter-buttons">
-<button class="btn" onclick="setPrice('100000-150000')">₹1 Lakh – ₹1.5 Lakh</button>
-<button class="btn" onclick="setPrice('150001-200000')">₹1.5 Lakh – ₹2 Lakh</button>
-<button class="btn" onclick="setPrice('all')">Show All</button>
+<button onclick="setPrice('100000-125000')">₹1L - ₹1.25L</button>
+<button onclick="setPrice('125000-150000')">₹1.25L - ₹1.5L</button>
+<button onclick="setPrice('150000-175000')">₹1.5L - ₹1.75L</button>
+<button onclick="setPrice('all')">Show All</button>
 </div>
 </div>
 
@@ -140,61 +146,63 @@ footer{background:#087d45;color:white;text-align:center;padding:25px}
 <div class="card searchable vehicle" data-price="120822">
 <h3>iQube 2.3 kWh</h3>
 <p class="price">₹1,20,822</p>
-<a href="https://www.tvsmotor.com/" target="_blank">TVS Official</a>
+<a class="btn" href="https://www.tvsmotor.com/" target="_blank">View Details</a>
 </div>
 
 <div class="card searchable vehicle" data-price="146032">
 <h3>iQube 3.1 kWh</h3>
 <p class="price">₹1,46,032</p>
-<a href="https://www.tvsmotor.com/" target="_blank">TVS Official</a>
+<a class="btn" href="https://www.tvsmotor.com/" target="_blank">View Details</a>
 </div>
 
 <div class="card searchable vehicle" data-price="153149">
 <h3>iQube 3.5 kWh</h3>
 <p class="price">₹1,53,149</p>
-<a href="https://www.tvsmotor.com/" target="_blank">TVS Official</a>
+<a class="btn" href="https://www.tvsmotor.com/" target="_blank">View Details</a>
 </div>
 
 <div class="card searchable vehicle" data-price="156700">
 <h3>iQube MillionR</h3>
 <p class="price">₹1,56,700</p>
-<a href="https://www.tvsmotor.com/" target="_blank">TVS Official</a>
+<a class="btn" href="https://www.tvsmotor.com/" target="_blank">View Details</a>
 </div>
 
 <div class="card searchable vehicle" data-price="168016">
 <h3>iQube S 4.7 kWh</h3>
 <p class="price">₹1,68,016</p>
-<a href="https://www.tvsmotor.com/" target="_blank">TVS Official</a>
+<a class="btn" href="https://www.tvsmotor.com/" target="_blank">View Details</a>
 </div>
 
 <div class="card searchable vehicle" data-price="180377">
 <h3>iQube ST 5.3 kWh</h3>
 <p class="price">₹1,80,377</p>
-<a href="https://www.tvsmotor.com/" target="_blank">TVS Official</a>
+<a class="btn" href="https://www.tvsmotor.com/" target="_blank">View Details</a>
 </div>
 
 <div class="card searchable vehicle" data-price="189544">
 <h3>iQube ST Android Auto</h3>
 <p class="price">₹1,89,544</p>
-<a href="https://www.tvsmotor.com/" target="_blank">TVS Official</a>
+<a class="btn" href="https://www.tvsmotor.com/" target="_blank">View Details</a>
 </div>
 
 <div class="card searchable vehicle" data-price="105150">
-<h3>Orbiter V1 – 1.8 kWh</h3>
+<h3>Orbiter V1 - 1.8 kWh</h3>
 <p class="price">₹1,05,150</p>
 <p>IDC Range: 92 km</p>
-<a href="https://www.tvsmotor.com/electric-scooters/tvs-orbiter" target="_blank">TVS Official</a>
+<a class="btn" href="https://www.tvsmotor.com/electric-scooters/tvs-orbiter" target="_blank">View Details</a>
 </div>
 
 <div class="card searchable vehicle" data-price="118930">
-<h3>Orbiter V2 – 3.1 kWh</h3>
+<h3>Orbiter V2 - 3.1 kWh</h3>
 <p class="price">₹1,18,930</p>
+<p><strong>Ex-showroom Price (existing listed price)</strong></p>
 <p>IDC Range: 158 km</p>
-<a href="https://www.tvsmotor.com/electric-scooters/tvs-orbiter" target="_blank">TVS Official</a>
+<a class="btn" href="https://www.tvsmotor.com/electric-scooters/tvs-orbiter" target="_blank">View Details</a>
 </div>
 
 </div>
-<p class="small">Prices are indicative ex-showroom figures. Confirm final prices with an authorized TVS dealer.</p>
+
+<p class="small">Prices are indicative existing listed prices. Actual showroom prices may vary.</p>
 </section>
 
 <section id="charging">
@@ -204,13 +212,13 @@ footer{background:#087d45;color:white;text-align:center;padding:25px}
 <h3>Lokesh EV Charging Hub</h3>
 <p>BOLT EARTH</p>
 <p>📍 Amulya Colony, Nalgonda</p>
-<p><strong>🟢 Open 24 Hours</strong></p>
-<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Amulya+Colony+Nalgonda" target="_blank">Get Location</a>
+<p><strong style="color:#087d45">🟢 Open 24 Hours</strong></p>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Lokesh+EV+Charging+Hub+Amulya+Colony+Nalgonda" target="_blank">📍 Get Directions</a>
 </div>
 </section>
 
 <footer>
-<h2 style="color:white">⚡ LOCAL EV HUB</h2>
+<h2>⚡ LOCAL EV HUB</h2>
 <p>Your Local Electric Vehicle Directory</p>
 <p>Nalgonda, Telangana</p>
 <p>© 2026 LOCAL EV HUB</p>
@@ -221,6 +229,7 @@ function openMenu(){
  document.getElementById("drawer").classList.add("show");
  document.getElementById("overlay").classList.add("show");
 }
+
 function closeMenu(){
  document.getElementById("drawer").classList.remove("show");
  document.getElementById("overlay").classList.remove("show");
@@ -234,16 +243,16 @@ function applyFilters(){
  const range=priceFilter.value;
 
  document.querySelectorAll(".searchable").forEach(card=>{
-  let matchesSearch=card.innerText.toLowerCase().includes(search);
-  let matchesPrice=true;
+   let matchesSearch=card.innerText.toLowerCase().includes(search);
+   let matchesPrice=true;
 
-  if(card.classList.contains("vehicle") && range!=="all"){
-   const [min,max]=range.split("-").map(Number);
-   const price=Number(card.dataset.price);
-   matchesPrice=price>=min && price<=max;
-  }
+   if(card.classList.contains("vehicle") && range!=="all"){
+     const [min,max]=range.split("-").map(Number);
+     const price=Number(card.dataset.price);
+     matchesPrice=price>=min && price<=max;
+   }
 
-  card.classList.toggle("hidden",!(matchesSearch&&matchesPrice));
+   card.classList.toggle("hidden",!(matchesSearch && matchesPrice));
  });
 }
 
@@ -254,7 +263,7 @@ function setPrice(value){
  priceFilter.value=value;
  searchBox.value="";
  applyFilters();
- document.getElementById("vehicles").scrollIntoView();
+ document.getElementById("vehicles").scrollIntoView({behavior:"smooth"});
 }
 </script>
 
