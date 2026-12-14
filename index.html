@@ -3,348 +3,289 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Find EV showrooms, TVS electric scooters, prices and charging points in Nalgonda with LOCAL EV HUB.">
-<meta name="theme-color" content="#087b45">
-<title>LOCAL EV HUB | Nalgonda EV Directory</title>
+<title>LOCAL EV HUB | EV Showrooms, TVS iQube & Orbiter in Nalgonda</title>
+<meta name="description" content="Find EV showrooms in Nalgonda, electric vehicle showrooms near you, TVS iQube and TVS Orbiter details and prices, and EV charging stations in Nalgonda with LOCAL EV HUB.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://localevhub.github.io/">
+<meta property="og:title" content="LOCAL EV HUB | EV Showrooms in Nalgonda">
+<meta property="og:description" content="Find EV showrooms, TVS iQube, TVS Orbiter and EV charging stations in Nalgonda.">
+<meta property="og:url" content="https://localevhub.github.io/">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoDealer",
+  "name": "ARVEE TVS - Nalgonda",
+  "telephone": "+91-9346084175",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Nalgonda",
+    "addressRegion": "Telangana",
+    "addressCountry": "IN"
+  },
+  "areaServed": "Nalgonda",
+  "description": "TVS showroom listing on LOCAL EV HUB. Contact the showroom directly to confirm vehicle availability and prices."
+}
+</script>
 <style>
-:root{
-  --green:#078743;--green2:#0aa45a;--deep:#064d30;--mint:#e8f7ed;
-  --pale:#f4fbf6;--ink:#14251b;--muted:#68776e;--line:#dce9df;
-  --white:#fff;--shadow:0 12px 30px rgba(10,75,40,.08)
-}
+:root{--green:#087b45;--dark:#075b35;--pale:#eaf7ef;--ink:#17251d;--muted:#65756b;--line:#dce9df}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:100px}
-body{margin:0;background:var(--pale);color:var(--ink);font:15px/1.5 Arial,Helvetica,sans-serif}
-a{color:inherit}
-header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.header-inner{max-width:1180px;margin:auto;padding:12px 18px;display:flex;align-items:center;gap:14px}
-.menu{width:48px;height:48px;border:0;border-radius:15px;background:var(--mint);color:var(--green);font-size:26px;cursor:pointer}
-.brand{font-size:22px;line-height:1.1;font-weight:900;letter-spacing:.2px;color:var(--deep)}
-.brand small{display:block;margin-top:5px;font-size:10px;letter-spacing:2px;color:#718078;font-weight:800}
-.header-mark{margin-left:auto;color:var(--green);font-size:28px}
-nav{display:none;max-width:1180px;margin:auto;padding:0 18px 13px;gap:8px;grid-template-columns:repeat(4,1fr)}
-nav.open{display:grid}
-nav a{padding:11px 8px;text-align:center;text-decoration:none;background:var(--mint);border-radius:12px;color:var(--deep);font-weight:800}
-main{max-width:1180px;margin:auto;padding:20px 18px 34px}
-.hero{position:relative;overflow:hidden;min-height:260px;border-radius:28px;padding:34px;color:#fff;background:radial-gradient(circle at 78% 25%,rgba(126,235,155,.5),transparent 25%),linear-gradient(115deg,#075b35,#078746 58%,#10a65c);box-shadow:0 16px 35px rgba(4,91,49,.16)}
-.hero:after{content:"⚡";position:absolute;right:8%;top:18px;font-size:clamp(100px,19vw,190px);line-height:1;color:rgba(255,255,255,.16);transform:rotate(-12deg)}
-.hero-copy{position:relative;z-index:1;max-width:610px}
-.eyebrow{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.24);border-radius:30px;padding:6px 12px;font-size:12px;font-weight:800;letter-spacing:1px}
-.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.08;margin:17px 0 12px;max-width:570px}
-.hero h1 span{color:#c9ff9b}
-.hero p{font-size:17px;max-width:480px;margin:0 0 20px;color:#effff3}
-.location-pill{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--deep);padding:9px 15px;border-radius:30px;font-weight:800}
-.hero-art{position:absolute;right:5%;bottom:15px;font-size:clamp(48px,9vw,100px);z-index:1;filter:drop-shadow(0 12px 10px #003b2544)}
-.quicklinks{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:18px 0}
-.quicklinks a{min-height:110px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;text-decoration:none;text-align:center;background:#fff;border:1px solid var(--line);border-radius:20px;padding:14px 8px;color:var(--deep);font-weight:900;box-shadow:var(--shadow);transition:.18s}
-.quicklinks a:hover{transform:translateY(-3px);border-color:#9bd5ad}
-.quicklinks .ico{font-size:31px;line-height:1}
-.search-wrap{display:flex;gap:8px;background:#fff;border:1px solid #cddfd2;border-radius:18px;padding:7px 8px 7px 17px;box-shadow:var(--shadow);margin:18px 0 28px}
-.search-wrap input{border:0;outline:0;flex:1;min-width:0;font-size:16px;padding:8px;background:transparent}
-.search-wrap button{border:0;border-radius:13px;background:var(--green);color:#fff;padding:0 19px;font-size:19px;cursor:pointer}
-section{scroll-margin-top:110px;margin-top:28px}
-.section-head{display:flex;align-items:center;gap:12px;margin-bottom:13px}
-.section-icon{width:42px;height:42px;display:grid;place-items:center;background:#dff4e5;color:var(--green);border-radius:13px;font-size:24px}
-.section-head h2{font-size:25px;line-height:1.15;margin:0}
-.section-head p{margin:3px 0 0;color:var(--muted);font-size:13px}
-.viewall{margin-left:auto;text-decoration:none;background:#e3f6e8;color:var(--deep);padding:9px 13px;border-radius:30px;font-weight:800;white-space:nowrap}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:13px}
-.card{background:#fff;border:1px solid var(--line);border-radius:19px;padding:17px;box-shadow:var(--shadow);min-width:0}
-.card h3{font-size:18px;line-height:1.25;margin:7px 0}
-.muted{font-size:13px;color:var(--muted)}
-.tag{display:inline-block;background:#e4f7e9;color:var(--deep);border-radius:30px;padding:5px 10px;font-size:11px;font-weight:900}
-.card-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;padding:10px 13px;border-radius:11px;font-size:12px;font-weight:900}
-.btn-primary{background:var(--green);color:#fff}
-.btn-soft{background:var(--mint);color:var(--deep)}
-.vehicle-card{position:relative;overflow:hidden}
-.vehicle-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
-.vehicle-art{font-size:48px;line-height:1}
-.vehicle-card h3{margin:9px 0 4px}
-.price{font-size:23px;color:var(--deep);font-weight:900;letter-spacing:-.5px}
-.price-note{font-size:12px;color:var(--muted);margin:3px 0 8px}
-.specs{display:flex;justify-content:space-between;gap:8px;border-top:1px solid var(--line);padding-top:10px;margin-top:10px;font-size:12px;color:#52645a}
-.official{display:block;text-align:center;margin-top:12px;padding:10px;background:#e6f8e9;border-radius:11px;color:var(--deep);font-weight:900;text-decoration:none;font-size:13px}
-.filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0}
-.field{background:#fff;border:1px solid var(--line);border-radius:14px;padding:11px;min-width:0}
-.field label{display:block;color:var(--muted);font-size:11px;font-weight:900;margin-bottom:6px}
-select{width:100%;min-width:0;padding:10px 8px;border:1px solid #d4e3d8;border-radius:9px;background:#fff;color:var(--ink);font-size:13px}
-.buttons{display:flex;gap:9px;margin:10px 0 15px}
-.buttons button{border:0;border-radius:11px;background:var(--green);color:#fff;padding:11px 17px;font-weight:900;cursor:pointer}
-.buttons .clear{background:#68796f}
-.note{background:#fff9e9;border:1px solid #f0e2b9;border-radius:14px;padding:13px;color:#665522;font-size:12px;margin:14px 0}
-.gov-card{background:#effaf2;border-color:#b9dfc3;margin:14px 0}
-.gov-card h3{margin:8px 0}
-.gov-card a{color:var(--green);font-weight:900;text-decoration:none}
-.charging-card{display:grid;grid-template-columns:160px 1fr auto;align-items:center;gap:17px}
-.charging-art{height:116px;border-radius:14px;background:linear-gradient(135deg,#dff5e5,#b7e8c5);display:grid;place-items:center;font-size:55px}
-.charging-card .card-actions{margin-top:0}
-#noResults{display:none;padding:14px;background:#fff;border-radius:12px;color:var(--muted)}
-footer{text-align:center;padding:25px 16px 32px;color:var(--muted);font-size:12px}
-.footer-brand{font-size:18px;color:var(--deep);font-weight:900;margin-bottom:5px}
-@media(max-width:760px){
- main{padding:14px 13px 28px}.header-inner{padding:10px 13px}.brand{font-size:19px}.brand small{font-size:8px;letter-spacing:1.4px}
- .hero{padding:26px 22px;min-height:250px}.hero-art{right:3%;bottom:8px;opacity:.9}
- .quicklinks{grid-template-columns:repeat(2,1fr);gap:10px}.quicklinks a{min-height:95px}
- .filters{grid-template-columns:repeat(2,minmax(0,1fr))}
- nav{padding:0 13px 12px}nav.open{grid-template-columns:repeat(2,1fr)}
- .charging-card{grid-template-columns:100px 1fr}.charging-card .card-actions{grid-column:1/-1}
- .charging-art{height:100px;font-size:42px}
-}
-@media(max-width:420px){
- .brand{font-size:17px}.brand small{font-size:7px;letter-spacing:1px}
- .hero h1{font-size:31px}.hero p{font-size:14px}.hero-art{font-size:55px;right:4%;bottom:6px}
- .section-head h2{font-size:21px}.section-icon{width:38px;height:38px}
- .viewall{font-size:11px;padding:8px}.card{padding:14px}
- .charging-card{grid-template-columns:1fr}.charging-art{height:95px}
-}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f5faf6;color:var(--ink);font:15px/1.5 Arial,sans-serif}
+header{background:#fff;position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.menu{border:0;background:var(--pale);color:var(--green);font-size:25px;border-radius:10px;padding:4px 12px;cursor:pointer}
+.brand{font-size:19px;font-weight:800;color:var(--dark)}
+.brand small{display:block;font-size:10px;letter-spacing:2px;color:var(--muted)}
+nav{display:none;background:#fff;padding:12px 16px;border-bottom:1px solid var(--line)}
+nav.open{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+nav a{padding:12px 6px;text-align:center;text-decoration:none;color:var(--dark);background:var(--pale);border-radius:10px;font-weight:700}
+main{max-width:980px;margin:auto;padding:18px}
+.hero{background:linear-gradient(120deg,#087b45,#0c9a5b);color:#fff;padding:24px;border-radius:18px}
+.hero h1{margin:0 0 5px;font-size:25px}.hero p{margin:0;opacity:.92}
+.quicklinks{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:14px 0}
+.quicklinks a{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 5px;text-align:center;text-decoration:none;color:var(--dark);font-weight:700}
+.search{width:100%;padding:14px;border:1px solid var(--line);border-radius:12px;margin:10px 0 16px;font-size:16px}
+h2{font-size:21px;margin:24px 0 12px}.sub{color:var(--muted);margin-top:-8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:15px}
+.card h3{margin:4px 0}.price{font-size:19px;font-weight:800;color:var(--dark)}
+.muted{color:var(--muted);font-size:13px}
+.tag{display:inline-block;background:var(--pale);color:var(--dark);padding:4px 8px;border-radius:20px;font-size:12px;margin:3px 0}
+a.action{display:inline-block;margin-top:9px;color:var(--green);font-weight:700;text-decoration:none}
+.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:12px 0}
+.field{background:#fff;border:1px solid var(--line);padding:10px;border-radius:12px}
+.field label{display:block;font-size:12px;font-weight:700;color:var(--muted);margin-bottom:5px}
+select{width:100%;padding:11px;border:1px solid var(--line);border-radius:8px;background:#fff;font-size:15px;color:var(--ink)}
+.buttons{display:flex;gap:9px;flex-wrap:wrap;margin:10px 0}
+button.apply{background:var(--green);color:#fff;border:0;border-radius:10px;padding:12px 18px;font-weight:700;cursor:pointer}
+button.clear{background:#60756a}
+.note{background:#fff8e7;border:1px solid #f0dfb3;padding:12px;border-radius:12px;font-size:13px;color:#65521d;margin:12px 0}
+footer{text-align:center;padding:28px;color:var(--muted);font-size:12px}
+@media(max-width:520px){nav.open{grid-template-columns:1fr}.hero{padding:20px}.quicklinks{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <header>
-  <div class="header-inner">
-    <button class="menu" aria-label="Open menu" onclick="toggleMenu()">☰</button>
-    <div class="brand">LOCAL EV HUB<small>NALGONDA • ELECTRIC MOBILITY DIRECTORY</small></div>
-    <div class="header-mark" aria-hidden="true">↯</div>
-  </div>
-  <nav id="mainNav">
-    <a href="#showrooms" onclick="closeMenu()">🏬 EV Showrooms</a>
-    <a href="#vehicles" onclick="closeMenu()">🛵 EV Vehicles</a>
-    <a href="#price-selection" onclick="closeMenu()">₹ Price Selection</a>
-    <a href="#charging" onclick="closeMenu()">🔋 Charging Points</a>
-  </nav>
+  <button class="menu" aria-label="Open menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+  <div class="brand">LOCAL EV HUB<small>NALGONDA • ELECTRIC MOBILITY DIRECTORY</small></div>
 </header>
+
+<nav>
+  <a href="#showrooms" onclick="closeMenu()">EV Showrooms</a>
+  <a href="#vehicles" onclick="closeMenu()">EV Vehicles</a>
+  <a href="#charging" onclick="closeMenu()">Charging Points</a>
+</nav>
 
 <main>
   <section class="hero">
-    <div class="hero-copy">
-      <span class="eyebrow">NALGONDA EV DIRECTORY</span>
-      <h1>Find Your EV.<br><span>Find Your Charge.</span></h1>
-      <p>EV showrooms, electric scooters, prices and charging points in Nalgonda.</p>
-      <span class="location-pill">📍 Nalgonda, Telangana</span>
-    </div>
-    <div class="hero-art" aria-hidden="true">🛵 ⚡ 🔌</div>
+    <h1>Find EV Showrooms & Charging Points</h1>
+    <p>Explore electric vehicles and services around Nalgonda.</p>
   </section>
 
   <div class="quicklinks">
-    <a href="#showrooms"><span class="ico">🏬</span>EV Showrooms</a>
-    <a href="#vehicles"><span class="ico">🛵</span>EV Vehicles</a>
-    <a href="#price-selection"><span class="ico">🏷️</span>Price Selection</a>
-    <a href="#charging"><span class="ico">🔋</span>Charging Points</a>
+    <a href="#showrooms">EV Showrooms</a>
+    <a href="#vehicles">EV Vehicles</a>
+    <a href="#charging">Charging Points</a>
   </div>
 
-  <div class="search-wrap">
-    <input id="search" type="search" placeholder="Search showroom, vehicle or charging point..." oninput="updateResults()" aria-label="Search LOCAL EV HUB">
-    <button type="button" aria-label="Search">⌕</button>
-  </div>
+  <input class="search" id="search" placeholder="Search showroom, vehicle or charging point..." oninput="updateResults()" aria-label="Search">
 
   <section id="showrooms">
-    <div class="section-head">
-      <div class="section-icon">🏬</div>
-      <div><h2>EV Showrooms</h2><p>Arvee TVS branches in and around Nalgonda</p></div>
-      <a class="viewall" href="#showrooms">View All →</a>
-    </div>
+    <h2>EV Showrooms</h2>
+    <p class="sub">Arvee TVS branches</p>
     <div class="grid">
-      <article class="card searchable">
-        <span class="tag">TVS SHOWROOM</span><h3>Arvee TVS – Nalgonda</h3>
-        <p class="muted">📍 Nalgonda, Telangana</p>
-        <div class="card-actions">
-          <a class="btn btn-soft" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Arvee+TVS+Nalgonda+Telangana">📍 View Location</a>
-          <a class="btn btn-primary" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Arvee+TVS+Nalgonda+Telangana">Directions ↗</a>
+      <div class="card searchable">
+        <h3>Arvee TVS – Nalgonda</h3><span class="tag">TVS Showroom</span>
+        <p class="muted">Nalgonda, Telangana</p>
+        <p><a class="action" href="tel:9346084175">📞 9346084175 — Call ARVEE TVS</a></p>
+        <div class="buttons">
+          <a class="action" href="https://www.google.com/maps/dir/?api=1&destination=Arvee+TVS%2C+Nalgonda%2C+Telangana" target="_blank" rel="noopener">➤ Directions</a>
+          <a class="action" href="https://www.google.com/maps/search/?api=1&query=Arvee+TVS%2C+Nalgonda%2C+Telangana" target="_blank" rel="noopener">📍 View Location ↗</a>
         </div>
-      </article>
-      <article class="card searchable">
-        <span class="tag">TVS SHOWROOM</span><h3>Arvee TVS – Nakrekal</h3>
-        <p class="muted">📍 Nakrekal, Telangana</p>
-        <div class="card-actions">
-          <a class="btn btn-soft" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Arvee+TVS+Nakrekal+Telangana">📍 View Location</a>
-          <a class="btn btn-primary" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Arvee+TVS+Nakrekal+Telangana">Directions ↗</a>
-        </div>
-      </article>
-      <article class="card searchable">
-        <span class="tag">TVS SHOWROOM</span><h3>Arvee TVS – Chandur</h3>
-        <p class="muted">📍 Chandur, Telangana</p>
-        <div class="card-actions">
-          <a class="btn btn-soft" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Arvee+TVS+Chandur+Telangana">📍 View Location</a>
-          <a class="btn btn-primary" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Arvee+TVS+Chandur+Telangana">Directions ↗</a>
-        </div>
-      </article>
-      <article class="card searchable">
-        <span class="tag">TVS SHOWROOM</span><h3>Arvee TVS – Chityal</h3>
-        <p class="muted">📍 Chityal, Telangana</p>
-        <div class="card-actions">
-          <a class="btn btn-soft" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Arvee+TVS+Chityala+Telangana">📍 View Location</a>
-          <a class="btn btn-primary" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Arvee+TVS+Chityala+Telangana">Directions ↗</a>
-        </div>
-      </article>
+      </div>
+      <div class="card searchable">
+        <h3>Arvee TVS – Nakrekal</h3><span class="tag">TVS Showroom</span>
+        <p class="muted">Nakrekal, Telangana</p>
+      </div>
+      <div class="card searchable">
+        <h3>Arvee TVS – Chandur</h3><span class="tag">TVS Showroom</span>
+        <p class="muted">Chandur, Telangana</p>
+      </div>
+      <div class="card searchable">
+        <h3>Arvee TVS – Chityal</h3><span class="tag">TVS Showroom</span>
+        <p class="muted">Chityal, Telangana</p>
+      </div>
     </div>
   </section>
 
   <section id="vehicles">
-    <div class="section-head">
-      <div class="section-icon">🛵</div>
-      <div><h2>EV Vehicles</h2><p>TVS iQube & TVS Orbiter – Hyderabad reference prices</p></div>
-      <a class="viewall" href="#price-selection">Filter Prices →</a>
-    </div>
-    <div class="filters" id="price-selection">
-      <div class="field"><label for="modelFilter">SELECT VEHICLE / MODEL</label>
+    <h2>EV Vehicles</h2>
+    <p class="sub">Hyderabad reference prices currently saved in this project. Confirm final on-road price and scheme eligibility with the TVS dealer.</p>
+
+    <div class="filters">
+      <div class="field">
+        <label for="modelFilter">Select Vehicle / Model</label>
         <select id="modelFilter" onchange="updateResults()">
-          <option value="">All EV Vehicles</option><option value="iqube">TVS iQube</option><option value="orbiter">TVS Orbiter</option>
+          <option value="">All EV Vehicles</option>
+          <option value="iqube">TVS iQube</option>
+          <option value="orbiter">TVS Orbiter</option>
         </select>
       </div>
-      <div class="field"><label for="priceFilter">SELECT PRICE RANGE</label>
+      <div class="field">
+        <label for="priceFilter">Select Price Range</label>
         <select id="priceFilter" onchange="updateResults()">
-          <option value="">All Prices</option><option value="100000-125000">₹1,00,000 – ₹1,25,000</option><option value="125001-150000">₹1,25,001 – ₹1,50,000</option><option value="150001-175000">₹1,50,001 – ₹1,75,000</option><option value="175001-200000">₹1,75,001 – ₹2,00,000</option>
+          <option value="">All Prices</option>
+          <option value="0-100000">Below ₹1,00,000</option>
+          <option value="100000-150000">₹1,00,000 – ₹1,50,000</option>
+          <option value="150001-170000">₹1,50,001 – ₹1,70,000</option>
+          <option value="170001-200000">₹1,70,001 – ₹2,00,000</option>
         </select>
       </div>
-      <div class="field"><label for="subsidyFilter">SUBSIDY SELECTION</label>
-        <select id="subsidyFilter" onchange="updateResults()">
-          <option value="">All subsidy statuses</option><option value="available">PM E-DRIVE shown</option><option value="unavailable">No subsidy shown</option>
-        </select>
-      </div>
-      <div class="field"><label for="sortFilter">SORT PRICES</label>
-        <select id="sortFilter" onchange="sortVehicles()"><option value="">Default order</option><option value="low">Low to High</option><option value="high">High to Low</option></select>
-      </div>
     </div>
-    <div class="buttons"><button type="button" onclick="updateResults()">Apply Selection</button><button type="button" class="clear" onclick="clearFilters()">Clear Filters</button></div>
-    <div class="note">ధరలు TVS అధికారిక వెబ్‌సైట్‌లో చూపిన Hyderabad reference Ex-showroom ధరలు. ధరలు మారవచ్చు. PM E-DRIVE మొత్తం TVS పేజీలో చూపిన చోట మాత్రమే చూపించాం. కొనుగోలు ముందు TVS డీలర్‌తో తాజా ధర, అర్హత నిర్ధారించండి.</div>
-    <div class="card gov-card">
-      <span class="tag">GOVERNMENT OF INDIA · PM E-DRIVE</span>
-      <h3>PM E-DRIVE Government Incentive</h3>
-      <p class="muted">Incentive availability and model eligibility are subject to official approval and scheme conditions. Confirm the final amount with the TVS dealer.</p>
-      <a href="https://pmedrive.heavyindustries.gov.in/" target="_blank" rel="noopener">Government PM E-DRIVE Official Portal ↗</a>
+    <div class="buttons">
+      <button class="apply" onclick="updateResults()">Apply Selection</button>
+      <button class="apply clear" onclick="clearFilters()">Clear</button>
     </div>
+
+    <div class="note">
+      ధరలు Hyderabad reference figures మాత్రమే. అదనపు ₹5,000 తగ్గింపు అర్హత/ప్రస్తుత పథకం నిర్ధారణపై ఆధారపడి ఉంటుంది; అందరికీ వర్తిస్తుందని హామీ కాదు. Dealer quotation తప్పనిసరిగా చెక్ చేయండి.
+    </div>
+
     <div class="grid" id="vehicleGrid">
-      <article class="card vehicle-card searchable vehicle" data-brand="iqube" data-price="120822" data-subsidy="available">
-        <div class="vehicle-top"><span class="tag">TVS iQUBE</span><span class="vehicle-art">🛵</span></div>
-        <h3>iQube 2.3 kWh</h3><div class="price">₹1,20,822</div><p class="price-note">TVS website PM E-DRIVE: ₹5,000</p>
-        <p class="muted">Effective Ex-showroom with displayed PM E-DRIVE: ₹1,15,822.</p>
-        <a class="official" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube-price-in-hyderabad" target="_blank" rel="noopener">TVS Official Details ↗</a>
-      </article>
-      <article class="card vehicle-card searchable vehicle" data-brand="iqube" data-price="146032" data-subsidy="available">
-        <div class="vehicle-top"><span class="tag">TVS iQUBE</span><span class="vehicle-art">🛵</span></div>
-        <h3>iQube 3.1 kWh</h3><div class="price">₹1,46,032</div><p class="price-note">TVS website PM E-DRIVE: ₹5,000</p>
-        <p class="muted">Effective Ex-showroom with displayed PM E-DRIVE: ₹1,41,032.</p>
-        <a class="official" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube-price-in-hyderabad" target="_blank" rel="noopener">TVS Official Details ↗</a>
-      </article>
-      <article class="card vehicle-card searchable vehicle" data-brand="iqube" data-price="153149" data-subsidy="available">
-        <div class="vehicle-top"><span class="tag">TVS iQUBE</span><span class="vehicle-art">🛵</span></div>
-        <h3>iQube 3.5 kWh</h3><div class="price">₹1,53,149</div><p class="price-note">TVS website PM E-DRIVE: ₹5,000</p>
-        <p class="muted">Effective Ex-showroom with displayed PM E-DRIVE: ₹1,48,149.</p>
-        <a class="official" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube-price-in-hyderabad" target="_blank" rel="noopener">TVS Official Details ↗</a>
-      </article>
-      <article class="card vehicle-card searchable vehicle" data-brand="iqube" data-price="156700" data-subsidy="available">
-        <div class="vehicle-top"><span class="tag">TVS iQUBE</span><span class="vehicle-art">🛵</span></div>
-        <h3>iQube MillionR Edition</h3><div class="price">₹1,56,700</div><p class="price-note">TVS website PM E-DRIVE: ₹5,000</p>
-        <p class="muted">Effective Ex-showroom with displayed PM E-DRIVE: ₹1,51,700.</p>
-        <a class="official" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube-price-in-hyderabad" target="_blank" rel="noopener">TVS Official Details ↗</a>
-      </article>
-      <article class="card vehicle-card searchable vehicle" data-brand="iqube" data-price="168016" data-subsidy="unavailable">
-        <div class="vehicle-top"><span class="tag">TVS iQUBE S</span><span class="vehicle-art">🛵</span></div>
-        <h3>iQube S 4.7 kWh</h3><div class="price">₹1,68,016</div><p class="price-note">PM E-DRIVE subsidy: Not available for this variant.</p>
-        <a class="official" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube-price-in-hyderabad" target="_blank" rel="noopener">TVS Official Details ↗</a>
-      </article>
-      <article class="card vehicle-card searchable vehicle" data-brand="iqube" data-price="180377" data-subsidy="unavailable">
-        <div class="vehicle-top"><span class="tag">TVS iQUBE ST</span><span class="vehicle-art">🛵</span></div>
-        <h3>iQube ST 5.3 kWh</h3><div class="price">₹1,80,377</div><p class="price-note">PM E-DRIVE subsidy: Not available for this variant.</p>
-        <a class="official" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube-price-in-hyderabad" target="_blank" rel="noopener">TVS Official Details ↗</a>
-      </article>
-      <article class="card vehicle-card searchable vehicle" data-brand="iqube" data-price="189544" data-subsidy="unavailable">
-        <div class="vehicle-top"><span class="tag">TVS iQUBE ST</span><span class="vehicle-art">🛵</span></div>
-        <h3>iQube ST Android Auto</h3><div class="price">₹1,89,544</div><p class="price-note">PM E-DRIVE subsidy: Not available for this variant.</p>
-        <a class="official" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube-price-in-hyderabad" target="_blank" rel="noopener">TVS Official Details ↗</a>
-      </article>
-      <article class="card vehicle-card searchable vehicle" data-brand="orbiter" data-price="105150" data-subsidy="available">
-        <div class="vehicle-top"><span class="tag">TVS ORBITER</span><span class="vehicle-art">🛵</span></div>
-        <h3>Orbiter V1 · 1.8 kWh</h3><div class="price">₹1,05,150</div><p class="price-note">TVS website PM E-DRIVE: ₹3,750</p>
-        <p class="muted">Displayed effective price: ₹1,01,400 · IDC Range: 92 km.</p>
-        <a class="official" href="https://www.tvsmotor.com/electric-scooters/tvs-orbiter" target="_blank" rel="noopener">TVS Official Details ↗</a>
-      </article>
-      <article class="card vehicle-card searchable vehicle" data-brand="orbiter" data-price="0" data-subsidy="unavailable">
-        <div class="vehicle-top"><span class="tag">TVS ORBITER</span><span class="vehicle-art">🛵</span></div>
-        <h3>Orbiter V2 · 3.1 kWh</h3><div class="price">Contact TVS dealer</div>
-        <p class="muted">IDC Range: 158 km. A separate V2 Ex-showroom price and PM E-DRIVE amount are not shown in the saved TVS price breakdown.</p>
-        <a class="official" href="https://www.tvsmotor.com/electric-scooters/tvs-orbiter" target="_blank" rel="noopener">TVS Official Details ↗</a>
-      </article>
+      <div class="card searchable vehicle" data-brand="iqube" data-price="120822">
+        <span class="tag">TVS iQube</span><h3>iQube 2.3 kWh</h3>
+        <div class="price">₹1,20,822</div>
+        <p class="muted">Hyderabad reference price</p>
+        <p class="muted">If eligible for an additional ₹5,000 benefit: indicative ₹1,15,822.</p>
+        <a class="action" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube" target="_blank" rel="noopener">Official TVS details ↗</a>
+      </div>
+      <div class="card searchable vehicle" data-brand="iqube" data-price="146032">
+        <span class="tag">TVS iQube</span><h3>iQube 3.1 kWh</h3>
+        <div class="price">₹1,46,032</div>
+        <p class="muted">Hyderabad reference price</p>
+        <p class="muted">If eligible for an additional ₹5,000 benefit: indicative ₹1,41,032.</p>
+        <a class="action" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube" target="_blank" rel="noopener">Official TVS details ↗</a>
+      </div>
+      <div class="card searchable vehicle" data-brand="iqube" data-price="153149">
+        <span class="tag">TVS iQube</span><h3>iQube 3.5 kWh</h3>
+        <div class="price">₹1,53,149</div>
+        <p class="muted">Hyderabad reference price</p>
+        <p class="muted">If eligible for an additional ₹5,000 benefit: indicative ₹1,48,149.</p>
+        <a class="action" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube" target="_blank" rel="noopener">Official TVS details ↗</a>
+      </div>
+      <div class="card searchable vehicle" data-brand="iqube" data-price="156700">
+        <span class="tag">TVS iQube</span><h3>iQube MillionR Edition</h3>
+        <div class="price">₹1,56,700</div>
+        <p class="muted">Hyderabad reference price</p>
+        <p class="muted">If eligible for an additional ₹5,000 benefit: indicative ₹1,51,700.</p>
+        <a class="action" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube" target="_blank" rel="noopener">Official TVS details ↗</a>
+      </div>
+      <div class="card searchable vehicle" data-brand="iqube" data-price="168016">
+        <span class="tag">TVS iQube S</span><h3>iQube S 4.7 kWh</h3>
+        <div class="price">₹1,68,016</div>
+        <p class="muted">Hyderabad reference price</p>
+        <p class="muted">Ask dealer to confirm any additional benefit and final price.</p>
+        <a class="action" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube" target="_blank" rel="noopener">Official TVS details ↗</a>
+      </div>
+      <div class="card searchable vehicle" data-brand="iqube" data-price="180377">
+        <span class="tag">TVS iQube ST</span><h3>iQube ST 5.3 kWh</h3>
+        <div class="price">₹1,80,377</div>
+        <p class="muted">Hyderabad reference price</p>
+        <p class="muted">Ask dealer to confirm any additional benefit and final price.</p>
+        <a class="action" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube" target="_blank" rel="noopener">Official TVS details ↗</a>
+      </div>
+      <div class="card searchable vehicle" data-brand="iqube" data-price="189544">
+        <span class="tag">TVS iQube ST</span><h3>iQube ST Android Auto</h3>
+        <div class="price">₹1,89,544</div>
+        <p class="muted">Hyderabad reference price</p>
+        <p class="muted">Ask dealer to confirm any additional benefit and final price.</p>
+        <a class="action" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube" target="_blank" rel="noopener">Official TVS details ↗</a>
+      </div>
+      <div class="card searchable vehicle" data-brand="orbiter" data-price="105150">
+        <span class="tag">TVS Orbiter</span><h3>Orbiter V1</h3>
+        <div class="price">₹1,05,150</div>
+        <p class="muted">Reference price; Hyderabad dealer price needs confirmation.</p>
+        <p class="muted">IDC Range: 86 km (reference figure; confirm current specification).</p>
+        <p class="muted">If eligible for an additional ₹5,000 benefit: indicative ₹1,00,150.</p>
+        <a class="action" href="https://www.tvsmotor.com/electric-scooters/tvs-orbiter" target="_blank" rel="noopener">Official TVS details ↗</a>
+      </div>
+      <div class="card searchable vehicle" data-brand="orbiter" data-price="115430">
+        <span class="tag">TVS Orbiter</span><h3>Orbiter V2 · 3.1 kWh</h3>
+        <div class="price">₹1,15,430</div>
+        <p class="muted">Ex-showroom reference price: ₹1,20,430</p>
+        <p class="muted">PM E-DRIVE subsidy: −₹5,000</p>
+        <p class="muted">IDC Range: 158 km (reference figure; confirm current specification).</p>
+        <p class="muted">Final price and subsidy eligibility should be confirmed with the TVS dealer.</p>
+        <a class="action" href="https://www.tvsmotor.com/electric-scooters/tvs-orbiter" target="_blank" rel="noopener">Official TVS details ↗</a>
+      </div>
     </div>
-    <p id="noResults">No matching vehicles found. Please change your selection.</p>
+    <p id="noResults" class="muted" style="display:none">No matching vehicles found. Please change your selection.</p>
   </section>
 
   <section id="charging">
-    <div class="section-head">
-      <div class="section-icon">🔋</div>
-      <div><h2>Charging Points</h2><p>EV charging location in Nalgonda</p></div>
-    </div>
-    <article class="card charging-card searchable">
-      <div class="charging-art" aria-hidden="true">🔌⚡</div>
-      <div>
-        <span class="tag">BOLT.EARTH</span>
+    <h2>Charging Points</h2>
+    <div class="grid">
+      <div class="card searchable">
+        <span class="tag">BOLT EARTH</span>
         <h3>Lokesh EV Charging Hub</h3>
-        <p class="muted">📍 Amulya Colony, Nalgonda</p>
-        <span class="tag">◷ Open 24 Hours</span>
+        <p>Amulya Colony, Nalgonda</p>
+        <p class="muted">Listed hours: Open 24 Hours</p>
+        <div class="buttons">
+          <a class="action" href="https://www.google.com/maps/dir/?api=1&destination=Lokesh+EV+Charging+Hub%2C+Amulya+Colony%2C+Nalgonda%2C+Telangana" target="_blank" rel="noopener">➤ Directions</a>
+          <a class="action" href="https://www.google.com/maps/search/?api=1&query=Lokesh+EV+Charging+Hub%2C+Amulya+Colony%2C+Nalgonda%2C+Telangana" target="_blank" rel="noopener">📍 View Location ↗</a>
+        </div>
       </div>
-      <div class="card-actions">
-        <a class="btn btn-primary" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Lokesh+EV+Charging+Hub+Amulya+Colony+Nalgonda">➤ Directions</a>
-        <a class="btn btn-soft" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Lokesh+EV+Charging+Hub+Amulya+Colony+Nalgonda">View Location ↗</a>
-      </div>
-    </article>
+    </div>
+  </section>
+  <section id="search-topics">
+    <h2>EV Showrooms and Charging Stations in Nalgonda</h2>
+    <div class="card">
+      <p>LOCAL EV HUB helps people find <strong>EV Showrooms in Nalgonda</strong> and <strong>Electric Vehicle Showrooms Near Me</strong>.</p>
+      <p>Explore <strong>TVS iQube</strong>, <strong>TVS iQube Price</strong>, <strong>TVS Orbiter</strong> and <strong>TVS Orbiter Price</strong> reference details, along with <strong>EV Charging Stations in Nalgonda</strong> and <strong>EV Charging Points</strong>.</p>
+      <p class="muted">Search LOCAL EV HUB for electric vehicle showrooms, vehicle information and charging locations around Nalgonda.</p>
+    </div>
   </section>
 </main>
-<footer>
-  <div class="footer-brand">⚡ LOCAL EV HUB</div>
-  EV Showrooms • EV Vehicles • Price Selection • Charging Points • Nalgonda
-  <p>© 2026 Local EV Hub · Connecting India with Electric Mobility</p>
-  <p>Prices and specifications are reference information and may change. Verify with the official TVS website or dealer before purchase.</p>
-</footer>
+
+<footer>LOCAL EV HUB • Prices and specifications are reference information and may change. Verify with the official TVS website/dealer before purchase.</footer>
 
 <script>
-function toggleMenu(){document.getElementById('mainNav').classList.toggle('open')}
-function closeMenu(){document.getElementById('mainNav').classList.remove('open')}
+function closeMenu(){
+  document.querySelector('nav').classList.remove('open');
+}
 function updateResults(){
   const query=document.getElementById('search').value.trim().toLowerCase();
   const brand=document.getElementById('modelFilter').value;
   const range=document.getElementById('priceFilter').value;
-  const subsidy=document.getElementById('subsidyFilter').value;
   let min=0,max=Infinity;
-  if(range)[min,max]=range.split('-').map(Number);
-  let visibleVehicles=0;
+  if(range){[min,max]=range.split('-').map(Number);}
+  let shown=0;
+
   document.querySelectorAll('.searchable').forEach(card=>{
     const text=card.textContent.toLowerCase();
     const isVehicle=card.classList.contains('vehicle');
-    let show=text.includes(query);
-    if(isVehicle && brand && card.dataset.brand!==brand)show=false;
+    let visible=text.includes(query);
+
+    if(isVehicle && brand && card.dataset.brand!==brand) visible=false;
+
     if(isVehicle && range){
       const price=Number(card.dataset.price);
-      if(!price || price<min || price>max)show=false;
+      if(!price || price<min || price>max) visible=false;
     }
-    if(isVehicle && subsidy && card.dataset.subsidy!==subsidy)show=false;
-    card.style.display=show?'':'none';
-    if(isVehicle && show)visibleVehicles++;
+
+    card.style.display=visible?'block':'none';
+    if(isVehicle && visible) shown++;
   });
-  const filtersActive=!!(brand||range||subsidy);
-  document.getElementById('noResults').style.display=(filtersActive && visibleVehicles===0)?'block':'none';
-}
-function sortVehicles(){
-  const grid=document.getElementById('vehicleGrid');
-  const cards=Array.from(grid.querySelectorAll('.vehicle'));
-  const mode=document.getElementById('sortFilter').value;
-  if(mode){
-    cards.sort((a,b)=>{
-      const pa=Number(a.dataset.price)||Number.MAX_SAFE_INTEGER;
-      const pb=Number(b.dataset.price)||Number.MAX_SAFE_INTEGER;
-      return mode==='low'?pa-pb:pb-pa;
-    });
-    cards.forEach(card=>grid.appendChild(card));
-  }
-  updateResults();
+
+  const hasVehicleFilters=brand!=='' || range!=='' || query!=='';
+  document.getElementById('noResults').style.display=(hasVehicleFilters && shown===0)?'block':'none';
 }
 function clearFilters(){
   document.getElementById('search').value='';
   document.getElementById('modelFilter').value='';
   document.getElementById('priceFilter').value='';
-  document.getElementById('subsidyFilter').value='';
-  document.getElementById('sortFilter').value='';
-  updateResults();
+  document.querySelectorAll('.searchable').forEach(card=>card.style.display='block');
+  document.getElementById('noResults').style.display='none';
 }
 </script>
 </body>
