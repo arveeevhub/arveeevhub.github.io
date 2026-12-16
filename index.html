@@ -188,6 +188,18 @@ footer{text-align:center;padding:30px 18px;color:var(--muted);font-size:12px;fon
   .buttons button{flex:1}
   main{padding:14px}
 }
+.hero-banner{
+  width:100%;
+  margin:7px 0;
+  border-radius:13px;
+  overflow:hidden;
+}
+.hero-banner img{
+  display:block;
+  width:100%;
+  height:auto;
+  object-fit:cover;
+}  
 </style>
 </head>
 <body>
@@ -202,12 +214,9 @@ footer{text-align:center;padding:30px 18px;color:var(--muted);font-size:12px;fon
   <a href="#vehicles" onclick="closeMenu()">EV Vehicles</a>
   <a href="#charging" onclick="closeMenu()">Charging Points</a>
 </nav>
-<section class="hero">
-  <div class="hero-copy">
-    <h1><span>Find EV Showrooms</span><span>&amp; Charging Points</span></h1>
-    <p>Explore electric vehicles and services around Nalgonda.</p>
-  </div>
-  <div class="hero-art" aria-label="Electric scooters">🛵 ⚡ 🛵</div>
+<section class="hero-banner">
+  <img src="local-ev-hub-banner.png"
+       alt="LOCAL EV HUB Nalgonda EV Directory">
 </section>
 <div class="quicklinks">
   <a href="#showrooms">🏬 EV Showrooms</a>
