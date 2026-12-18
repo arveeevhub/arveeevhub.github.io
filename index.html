@@ -98,7 +98,50 @@ h2.section{font-size:19px;margin:8px 2px 2px}
 </head>
 <body>
 <header><div class="menu">☰</div><div class="brand">ARVEE EV HUB<small>NALGONDA • ELECTRIC MOBILITY DIRECTORY</small></div></header>
-<section class="hero"><div class="banner"><div><h1>ARVEE EV HUB</h1><p>Nalgonda EV Directory</p><span class="loc">📍 Nalgonda, Telangana</span></div></div></section>
+
+<h2 class="section">🏬 EV Showroom</h2>
+<p class="desc">Arvee TVS showroom in Nalgonda.</p>
+
+<section class="showroom" id="showroom">
+  <div class="shop-photo">
+    ARVEE TVS
+    <small>Showroom photo slot — add your showroom photo here</small>
+  </div>
+
+  <div class="shop-info">
+    <h3>ARVEE TVS – Nalgonda</h3>
+    <span class="pill">TVS Showroom</span>
+
+    <p class="address">📍 Plot No. 4, 5, Beside Vishal Mart, DVK Road, Nalgonda – 508001</p>
+
+    <div class="contacts">
+      <div class="contact">☎ Sales Enquiry
+        <strong><a href="tel:+919346084175">9346084175</a></strong>
+      </div>
+
+      <div class="contact">🔧 Service
+        <strong>
+          <a href="tel:+919392283815">9392283815</a><br>
+          <a href="tel:+919951190590">9951190590</a>
+        </strong>
+      </div>
+
+      <div class="contact">⚙ Spare Parts
+        <strong><a href="tel:+918919941572">8919941572</a></strong>
+      </div>
+
+      <div class="contact">🚘 RSA (Road Side Assistance)
+        <strong><a href="tel:18002587111">18002587111</a></strong>
+      </div>
+    </div>
+
+    <div class="shop-actions">
+      <a class="outline" href="https://www.google.com/maps/search/?api=1&query=Arvee+TVS+Nalgonda" target="_blank">📍 Map Location</a>
+      <a class="outline" href="https://www.google.com/maps/dir/?api=1&destination=Arvee+TVS+Nalgonda" target="_blank">➤ Directions</a>
+    </div>
+  </div>
+</section>
+
 <nav class="quick"><a href="#showroom">🏬 EV Showroom</a><a href="#vehicles">🛵 EV Vehicles</a><a href="#charging">🔋 Charging Points</a></nav>
 <main>
 <div class="search"><span>🔍</span><input id="searchInput" type="search" placeholder="Search showroom, vehicle or charging point..." oninput="updateResults()"></div>
@@ -108,21 +151,6 @@ h2.section{font-size:19px;margin:8px 2px 2px}
 <div class="field"><label for="benefitFilter">Subsidy / Benefit</label><select id="benefitFilter" onchange="updateResults()"><option value="">All Options</option><option value="eligible">Subsidy Available</option><option value="regular">No Subsidy</option></select></div>
 </div>
 <div class="actions"><button onclick="updateResults()">Apply Selection</button><button class="clear" onclick="clearFilters()">↻ Clear</button></div>
-
-<h2 class="section" id="showroom">🏬 EV Showroom</h2><p class="desc">Arvee TVS showroom in Nalgonda.</p>
-<section class="showroom">
-<div class="shop-photo">ARVEE TVS<small>Showroom photo slot — add your showroom photo here</small></div>
-<div class="shop-info"><h3>ARVEE TVS – Nalgonda</h3><span class="pill">TVS Showroom</span>
-<p class="address">📍 Plot No. 4, 5, Beside Vishal Mart, DVK Road, Nalgonda – 508001</p>
-<div class="contacts">
-<div class="contact">☎ Sales Enquiry<strong><a href="tel:+919346084175">9346084175</a></strong></div>
-<div class="contact">🔧 Service<strong><a href="tel:+919392283815">9392283815</a><br><a href="tel:+919951190590">9951190590</a></strong></div>
-<div class="contact">⚙ Spare Parts<strong><a href="tel:+918919941572">8919941572</a></strong></div>
-<div class="contact">🚘 RSA (Road Side Assistance)<strong><a href="tel:18002587111">18002587111</a></strong></div>
-</div>
-<div class="shop-actions"><a class="outline" href="https://www.google.com/maps/search/?api=1&query=Arvee+TVS+Nalgonda" target="_blank">📍 Map Location</a><a class="outline" href="https://www.google.com/maps/dir/?api=1&destination=Arvee+TVS+Nalgonda" target="_blank">➤ Directions</a></div>
-</div></section>
-
 <div class="vehicle-head"><h2 class="section" id="vehicles">🛵 EV Vehicles</h2><strong>Ex-showroom prices</strong></div>
 <div class="notice">ధరలు Ex-showroom prices మాత్రమే. Subsidy amount అర్హత మరియు ప్రస్తుత ప్రభుత్వ పథకం నిబంధనలపై ఆధారపడి ఉంటుంది. Dealerతో eligibility మరియు final on-road price నిర్ధారించుకోండి.</div>
 <div class="vehicles" id="vehicleGrid">
@@ -136,7 +164,6 @@ h2.section{font-size:19px;margin:8px 2px 2px}
 <article class="vehicle searchable" data-brand="orbiter" data-price="105150" data-benefit="eligible"><span class="tag">TVS Orbiter</span><div class="photo-slot">Your vehicle photo</div><h3>Orbiter V1</h3><div class="price">₹1,05,150</div><p class="muted">Ex-showroom price</p><span class="benefit">🏷 Subsidy Amount: ₹3,750 (if eligible)</span><a class="details" href="https://www.tvsmotor.com/electric-scooters/tvs-orbiter" target="_blank">Official TVS details ↗</a></article>
 <article class="vehicle searchable" data-brand="orbiter" data-price="120430" data-benefit="eligible"><span class="tag">TVS Orbiter</span><div class="photo-slot">Your vehicle photo</div><h3>Orbiter V2</h3><div class="price">₹1,20,430</div><p class="muted">Ex-showroom price</p><span class="benefit">🏷 Subsidy Amount: ₹5,000 (if eligible)</span><a class="details" href="https://www.tvsmotor.com/electric-scooters/tvs-orbiter" target="_blank">Official TVS details ↗</a></article>
 </div>
-
 <h2 class="section" id="charging">🔋 Charging Points</h2>
 <section class="charging"><div><h3>Lokesh EV Charging Hub <span class="pill">BOLT.EARTH</span></h3><p>📍 Amulya Colony, Nalgonda</p><p>🕒 Listed Hours: <strong>Open 24 Hours</strong></p><small>Please verify exact location and current availability before travel.</small></div><div class="charging-actions"><a class="outline" href="https://www.google.com/maps/search/?api=1&query=Lokesh+EV+Charging+Hub+Amulya+Colony+Nalgonda" target="_blank">📍 View Location</a><a class="outline" href="https://www.google.com/maps/dir/?api=1&destination=Lokesh+EV+Charging+Hub+Nalgonda" target="_blank">➤ Directions</a></div></section>
 <section class="seo"><h2>EV Showroom and Charging Stations in Nalgonda</h2><p><strong>ARVEE EV HUB</strong> helps people find EV Showroom in Nalgonda and Electric Vehicle Showroom Near Me. Explore TVS iQube, TVS Orbiter, ex-showroom price information and EV Charging Stations in Nalgonda.</p></section>
