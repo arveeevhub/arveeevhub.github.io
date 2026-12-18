@@ -19,6 +19,81 @@ h2.section{font-size:27px;color:var(--d);font-weight:1000;margin:17px 3px 5px}.d
 .charging{display:flex;justify-content:space-between;align-items:center;gap:14px;background:white;border:1px solid var(--line);border-radius:16px;padding:15px 18px;margin:10px 0 17px;box-shadow:0 4px 14px #003d2010}.charging h3{margin:0 0 5px;font-size:21px}.charging p{margin:4px 0}.charging-actions{display:flex;gap:9px;flex-wrap:wrap}.seo{background:white;border:1px solid var(--line);border-radius:15px;padding:17px;margin:15px 0}.seo h2{color:var(--d);margin:0 0 8px}.footer{background:#00552a;color:white;text-align:center;padding:15px;font-size:13px;font-weight:700}
 @media(max-width:900px){.vehicles{grid-template-columns:repeat(3,minmax(0,1fr))}.showroom{grid-template-columns:1fr}.shop-photo{min-height:160px}}
 @media(max-width:600px){header{padding:9px 12px}.brand{font-size:21px}.brand small{font-size:9px}.banner{min-height:190px;padding:17px 8px}.quick{gap:6px;padding:0 8px}.quick a{font-size:13px;padding:11px 3px}.filters{grid-template-columns:1fr;gap:8px}.actions{margin-bottom:15px}.vehicles{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.vehicle{padding:8px}.vehicle h3{font-size:15px}.price{font-size:19px}.photo-slot{height:82px}.contacts{grid-template-columns:1fr 1fr}.contact{font-size:12px;padding:7px}.contact strong{font-size:15px}.shop-info h3{font-size:22px}h2.section{font-size:23px}.charging{align-items:flex-start;flex-direction:column}}
+
+/* COMPACT FIRST-SCREEN LAYOUT */
+.topbar{padding:6px 12px}
+.brand{font-size:20px}
+.brand small{font-size:9px;margin-top:2px}
+.hero{margin:6px auto;padding:0 8px}
+.banner{min-height:105px;padding:10px;border-radius:14px}
+.banner h1{font-size:clamp(23px,4vw,34px)}
+.banner p{font-size:13px;margin:3px 0 6px}
+.loc{font-size:11px;padding:5px 12px}
+.quick{gap:6px;margin-bottom:6px;padding:0 8px}
+.quick a{padding:7px 3px;font-size:12px;border-radius:9px}
+main{padding:0 8px 12px}
+.search{padding:7px 10px;margin-bottom:6px;border-radius:9px}
+.search input{font-size:13px}
+.filters{gap:6px}
+.field{padding:6px 8px;border-radius:9px}
+.field label{font-size:11px;margin-bottom:3px}
+.field select{font-size:12px;padding:5px}
+.actions{margin:6px 0 9px;gap:6px}
+button{font-size:12px;padding:7px 12px}
+h2.section{font-size:19px;margin:8px 2px 2px}
+.desc{font-size:11px;margin:0 2px 6px}
+.showroom{grid-template-columns:28% 1fr;gap:8px;padding:7px;margin-bottom:8px;border-radius:12px}
+.shop-photo{min-height:90px;font-size:17px;padding:7px;border-radius:8px}
+.shop-photo small{font-size:9px;margin-top:3px}
+.shop-info h3{font-size:17px;margin:0 0 3px}
+.pill{font-size:10px;padding:3px 7px}
+.address{font-size:11px;line-height:1.25;margin:4px 0}
+.contacts{gap:4px}
+.contact{font-size:10px;padding:5px;border-radius:7px}
+.contact strong{font-size:12px;margin-top:1px}
+.shop-actions{gap:5px;margin-top:5px}
+.outline{font-size:10px;padding:5px 7px;border-radius:7px}
+.notice{font-size:10px;padding:6px 8px;margin:5px 0 7px;line-height:1.25}
+.vehicles{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.vehicle{padding:6px;border-radius:10px}
+.tag{font-size:9px;padding:3px 6px}
+.photo-slot{height:42px;margin:4px 0;font-size:9px;border-radius:7px}
+.vehicle h3{font-size:11px;margin:3px 0}
+.price{font-size:14px;margin:1px 0}
+.muted{font-size:9px;margin:1px 0}
+.benefit,.none{font-size:9px;padding:3px 5px;margin:3px 0}
+.vehicle a.details{font-size:9px;margin-top:2px}
+.charging{padding:8px 10px;margin:5px 0 8px;border-radius:10px;gap:7px}
+.charging h3{font-size:15px;margin-bottom:2px}
+.charging p{font-size:10px;margin:2px 0}
+.charging small{font-size:9px}
+.charging-actions{gap:5px}
+.seo{padding:9px;margin:7px 0}
+.seo h2{font-size:15px}
+.seo p{font-size:10px;margin:4px 0}
+.footer{padding:8px;font-size:9px}
+@media(max-width:600px){
+  .topbar{padding:5px 9px}.brand{font-size:17px}.brand small{font-size:8px}
+  .banner{min-height:82px}.banner h1{font-size:24px}.banner p{font-size:11px}
+  .quick a{font-size:10px;padding:6px 2px}
+  .filters{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+  .field{padding:5px 4px}.field label{font-size:9px}.field select{font-size:10px;padding:4px 2px}
+  .showroom{grid-template-columns:1fr 1.6fr;gap:6px;padding:6px}
+  .shop-photo{min-height:80px;font-size:14px}
+  .shop-photo small{font-size:8px}
+  .shop-info h3{font-size:14px}
+  .address{font-size:9px}
+  .contact{font-size:8px;padding:4px}.contact strong{font-size:10px}
+  .outline{font-size:8px;padding:4px 5px}
+  .vehicles{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+  .vehicle{padding:4px}.vehicle h3{font-size:9px}.price{font-size:12px}
+  .tag,.benefit,.none{font-size:8px}
+  .photo-slot{height:34px;font-size:8px}
+  .vehicle a.details{font-size:8px}
+}
+
+.contact strong a{color:inherit;text-decoration:none;font:inherit;display:inline-block;position:relative;z-index:2;pointer-events:auto;touch-action:manipulation;padding:2px 0}.contact strong a:focus,.contact strong a:active{ text-decoration:underline }
+.contact{position:relative}.benefit{white-space:normal}.vehicle .muted{font-weight:700}
 </style>
 </head>
 <body>
@@ -40,10 +115,10 @@ h2.section{font-size:27px;color:var(--d);font-weight:1000;margin:17px 3px 5px}.d
 <div class="shop-info"><h3>ARVEE TVS – Nalgonda</h3><span class="pill">TVS Showroom</span>
 <p class="address">📍 Plot No. 4, 5, Beside Vishal Mart, DVK Road, Nalgonda – 508001</p>
 <div class="contacts">
-<div class="contact">☎ Sales Enquiry<strong>9346084175</strong></div>
-<div class="contact">🔧 Service<strong>9392283815<br>9951190590</strong></div>
-<div class="contact">⚙ Spare Parts<strong>8919941572</strong></div>
-<div class="contact">🚘 RSA (Road Side Assistance)<strong>18002587111</strong></div>
+<div class="contact">☎ Sales Enquiry<strong><a href="tel:+919346084175">9346084175</a></strong></div>
+<div class="contact">🔧 Service<strong><a href="tel:+919392283815">9392283815</a><br><a href="tel:+919951190590">9951190590</a></strong></div>
+<div class="contact">⚙ Spare Parts<strong><a href="tel:+918919941572">8919941572</a></strong></div>
+<div class="contact">🚘 RSA (Road Side Assistance)<strong><a href="tel:18002587111">18002587111</a></strong></div>
 </div>
 <div class="shop-actions"><a class="outline" href="https://www.google.com/maps/search/?api=1&query=Arvee+TVS+Nalgonda" target="_blank">📍 Map Location</a><a class="outline" href="https://www.google.com/maps/dir/?api=1&destination=Arvee+TVS+Nalgonda" target="_blank">➤ Directions</a></div>
 </div></section>
@@ -51,15 +126,15 @@ h2.section{font-size:27px;color:var(--d);font-weight:1000;margin:17px 3px 5px}.d
 <div class="vehicle-head"><h2 class="section" id="vehicles">🛵 EV Vehicles</h2><strong>Ex-showroom prices</strong></div>
 <div class="notice">ధరలు Ex-showroom prices మాత్రమే. Subsidy amount అర్హత మరియు ప్రస్తుత ప్రభుత్వ పథకం నిబంధనలపై ఆధారపడి ఉంటుంది. Dealerతో eligibility మరియు final on-road price నిర్ధారించుకోండి.</div>
 <div class="vehicles" id="vehicleGrid">
-<article class="vehicle searchable" data-brand="iqube" data-price="120822" data-benefit="eligible"><span class="tag">TVS iQube</span><div class="photo-slot">Your vehicle photo</div><h3>iQube 2.3 kWh</h3><div class="price">₹1,20,822</div><p class="muted">Ex-showroom price</p><span class="benefit">🏷 Subsidy: ₹5,000 (if eligible)</span><a class="details" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube" target="_blank">Official TVS details ↗</a></article>
-<article class="vehicle searchable" data-brand="iqube" data-price="146032" data-benefit="eligible"><span class="tag">TVS iQube</span><div class="photo-slot">Your vehicle photo</div><h3>iQube 3.1 kWh</h3><div class="price">₹1,46,032</div><p class="muted">Ex-showroom price</p><span class="benefit">🏷 Subsidy: ₹5,000 (if eligible)</span><a class="details" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube" target="_blank">Official TVS details ↗</a></article>
-<article class="vehicle searchable" data-brand="iqube" data-price="153149" data-benefit="eligible"><span class="tag">TVS iQube</span><div class="photo-slot">Your vehicle photo</div><h3>iQube 3.5 kWh</h3><div class="price">₹1,53,149</div><p class="muted">Ex-showroom price</p><span class="benefit">🏷 Subsidy: ₹5,000 (if eligible)</span><a class="details" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube" target="_blank">Official TVS details ↗</a></article>
-<article class="vehicle searchable" data-brand="iqube" data-price="156700" data-benefit="eligible"><span class="tag">TVS iQube</span><div class="photo-slot">Your vehicle photo</div><h3>iQube MillionR Edition</h3><div class="price">₹1,56,700</div><p class="muted">Ex-showroom price</p><span class="benefit">🏷 Subsidy: ₹5,000 (if eligible)</span><a class="details" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube" target="_blank">Official TVS details ↗</a></article>
+<article class="vehicle searchable" data-brand="iqube" data-price="120822" data-benefit="eligible"><span class="tag">TVS iQube</span><div class="photo-slot">Your vehicle photo</div><h3>iQube 2.3 kWh</h3><div class="price">₹1,20,822</div><p class="muted">Ex-showroom price</p><span class="benefit">🏷 Subsidy Amount: ₹5,000 (if eligible)</span><a class="details" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube" target="_blank">Official TVS details ↗</a></article>
+<article class="vehicle searchable" data-brand="iqube" data-price="146032" data-benefit="eligible"><span class="tag">TVS iQube</span><div class="photo-slot">Your vehicle photo</div><h3>iQube 3.1 kWh</h3><div class="price">₹1,46,032</div><p class="muted">Ex-showroom price</p><span class="benefit">🏷 Subsidy Amount: ₹5,000 (if eligible)</span><a class="details" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube" target="_blank">Official TVS details ↗</a></article>
+<article class="vehicle searchable" data-brand="iqube" data-price="153149" data-benefit="eligible"><span class="tag">TVS iQube</span><div class="photo-slot">Your vehicle photo</div><h3>iQube 3.5 kWh</h3><div class="price">₹1,53,149</div><p class="muted">Ex-showroom price</p><span class="benefit">🏷 Subsidy Amount: ₹5,000 (if eligible)</span><a class="details" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube" target="_blank">Official TVS details ↗</a></article>
+<article class="vehicle searchable" data-brand="iqube" data-price="156700" data-benefit="eligible"><span class="tag">TVS iQube</span><div class="photo-slot">Your vehicle photo</div><h3>iQube MillionR Edition</h3><div class="price">₹1,56,700</div><p class="muted">Ex-showroom price</p><span class="benefit">🏷 Subsidy Amount: ₹5,000 (if eligible)</span><a class="details" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube" target="_blank">Official TVS details ↗</a></article>
 <article class="vehicle searchable" data-brand="iqube" data-price="168016" data-benefit="regular"><span class="tag">TVS iQube S</span><div class="photo-slot">Your vehicle photo</div><h3>iQube S 4.7 kWh</h3><div class="price">₹1,68,016</div><p class="muted">Ex-showroom price</p><span class="none">✖ No Subsidy listed</span><a class="details" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube" target="_blank">Official TVS details ↗</a></article>
 <article class="vehicle searchable" data-brand="iqube" data-price="180377" data-benefit="regular"><span class="tag">TVS iQube ST</span><div class="photo-slot">Your vehicle photo</div><h3>iQube ST 5.3 kWh</h3><div class="price">₹1,80,377</div><p class="muted">Ex-showroom price</p><span class="none">✖ No Subsidy listed</span><a class="details" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube" target="_blank">Official TVS details ↗</a></article>
 <article class="vehicle searchable" data-brand="iqube" data-price="189544" data-benefit="regular"><span class="tag">TVS iQube ST</span><div class="photo-slot">Your vehicle photo</div><h3>iQube ST Android Auto</h3><div class="price">₹1,89,544</div><p class="muted">Ex-showroom price</p><span class="none">✖ No Subsidy listed</span><a class="details" href="https://www.tvsmotor.com/electric-scooters/tvs-iqube" target="_blank">Official TVS details ↗</a></article>
-<article class="vehicle searchable" data-brand="orbiter" data-price="105150" data-benefit="eligible"><span class="tag">TVS Orbiter</span><div class="photo-slot">Your vehicle photo</div><h3>Orbiter V1</h3><div class="price">₹1,05,150</div><p class="muted">Ex-showroom price</p><span class="benefit">🏷 Subsidy: ₹3,750 (if eligible)</span><a class="details" href="https://www.tvsmotor.com/electric-scooters/tvs-orbiter" target="_blank">Official TVS details ↗</a></article>
-<article class="vehicle searchable" data-brand="orbiter" data-price="120430" data-benefit="eligible"><span class="tag">TVS Orbiter</span><div class="photo-slot">Your vehicle photo</div><h3>Orbiter V2</h3><div class="price">₹1,20,430</div><p class="muted">Ex-showroom price</p><span class="benefit">🏷 Subsidy: ₹5,000 (if eligible)</span><a class="details" href="https://www.tvsmotor.com/electric-scooters/tvs-orbiter" target="_blank">Official TVS details ↗</a></article>
+<article class="vehicle searchable" data-brand="orbiter" data-price="105150" data-benefit="eligible"><span class="tag">TVS Orbiter</span><div class="photo-slot">Your vehicle photo</div><h3>Orbiter V1</h3><div class="price">₹1,05,150</div><p class="muted">Ex-showroom price</p><span class="benefit">🏷 Subsidy Amount: ₹3,750 (if eligible)</span><a class="details" href="https://www.tvsmotor.com/electric-scooters/tvs-orbiter" target="_blank">Official TVS details ↗</a></article>
+<article class="vehicle searchable" data-brand="orbiter" data-price="120430" data-benefit="eligible"><span class="tag">TVS Orbiter</span><div class="photo-slot">Your vehicle photo</div><h3>Orbiter V2</h3><div class="price">₹1,20,430</div><p class="muted">Ex-showroom price</p><span class="benefit">🏷 Subsidy Amount: ₹5,000 (if eligible)</span><a class="details" href="https://www.tvsmotor.com/electric-scooters/tvs-orbiter" target="_blank">Official TVS details ↗</a></article>
 </div>
 
 <h2 class="section" id="charging">🔋 Charging Points</h2>
